@@ -183,21 +183,21 @@ dependencies under their own licences (INTLIB, LINPACK, MINPACK-1).
 This wiki's policy treats the source as non-MIT (Boost is permissive
 but distinct), so we describe architecture from the user guide rather
 than from source reading. The package was historically distributed
-from <https://interval.louisiana.edu/GlobSol/download_GlobSol.html>.
+from [interval.louisiana.edu/GlobSol/download_GlobSol.html](https://interval.louisiana.edu/GlobSol/download_GlobSol.html).
 
 ## References
 
 1. Kearfott, R. B. (1996). *Rigorous Global Search: Continuous
    Problems*. Kluwer Academic, Dordrecht.
-   <https://doi.org/10.1007/978-1-4757-2495-0>
+   [doi:10.1007/978-1-4757-2495-0](https://doi.org/10.1007/978-1-4757-2495-0)
 2. Kearfott, R. B. (1997). Empirical evaluation of innovations in
    interval branch and bound algorithms for nonlinear systems.
    *SIAM J. Sci. Comput.* 18(2), 574–594.
-   <https://doi.org/10.1137/S1064827594266131>
+   [doi:10.1137/S1064827594266131](https://doi.org/10.1137/S1064827594266131)
 3. Kearfott, R. B., Dawande, M., Du, K. and Hu, C. (1994). Algorithm
    737: INTLIB — a portable Fortran 77 elementary function library.
    *ACM Trans. Math. Software* 20(4), 447–459.
-   <https://doi.org/10.1145/198429.198433>
+   [doi:10.1145/198429.198433](https://doi.org/10.1145/198429.198433) [[preprint]](https://interval.louisiana.edu/preprints/multcluster.pdf)
 4. Kearfott, R. B. (2007). *GlobSol User Guide*. Department of
    Mathematics, University of Louisiana at Lafayette. Local copy:
    `https://interval.louisiana.edu/preprints/GlobSol-user-guide-preprint.pdf`.
@@ -207,14 +207,14 @@ from <https://interval.louisiana.edu/GlobSol/download_GlobSol.html>.
    for MINPACK-1*. Tech. Rep. ANL-80-74, Argonne National Laboratory.
 7. Schichl, H. and Neumaier, A. (2005). Interval analysis on directed
    acyclic graphs for global optimization. *J. Global Optim.* 33(4),
-   541–562. <https://doi.org/10.1007/s10898-004-0937-z>
+   541–562. [doi:10.1007/s10898-004-0937-z](https://doi.org/10.1007/s10898-004-0937-z)
 8. Kearfott, R. B. and Hongthong, S. (2005). Validated linear
    relaxations and preprocessing: some experiments. *SIAM J. Optim.*
-   16, 418–433. <https://doi.org/10.1137/030602186>
+   16, 418–433. [doi:10.1137/030602186](https://doi.org/10.1137/030602186)
 9. Berz, M. et al. (1996). COSY INFINITY and its applications to
    nonlinear dynamics. In *Computational Differentiation*, SIAM,
    363–365.
-10. Wächter, A. and Biegler, L. T. IPOPT, <https://projects.coin-or.org/Ipopt>.
+10. Wächter, A. and Biegler, L. T. IPOPT, [projects.coin-or.org/Ipopt](https://projects.coin-or.org/Ipopt).
 
 Local PDFs: `https://interval.louisiana.edu/preprints/GlobSol-user-guide-preprint.pdf`,
 `https://interval.louisiana.edu/preprints/interval-methods-in-mathematical-programming.pdf`,

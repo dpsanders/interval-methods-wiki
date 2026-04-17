@@ -108,45 +108,45 @@ Other benchmarks frequently cited:
    *Proc. AAAI* 25, 99–104.
 2. Chabert, G. and Jaulin, L. (2009). Contractor programming.
    *Artificial Intelligence* 173(11), 1079–1100.
-   <https://doi.org/10.1016/j.artint.2009.03.002>
+   [doi:10.1016/j.artint.2009.03.002](https://doi.org/10.1016/j.artint.2009.03.002)
 3. Kearfott, R. B. (1996). *Rigorous Global Search: Continuous
    Problems*. Kluwer Academic, Dordrecht.
-   <https://doi.org/10.1007/978-1-4757-2495-0>
+   [doi:10.1007/978-1-4757-2495-0](https://doi.org/10.1007/978-1-4757-2495-0)
 4. Kearfott, R. B. (2007). *GlobSol User Guide*. Department of
    Mathematics, University of Louisiana at Lafayette. Local copy:
    `https://interval.louisiana.edu/preprints/GlobSol-user-guide-preprint.pdf`.
 5. Neumaier, A. (2004). Complete search in continuous global
    optimization and constraint satisfaction. *Acta Numerica* 13,
-   271–369. <https://doi.org/10.1017/S0962492904000194>
+   271–369. [doi:10.1017/S0962492904000194](https://doi.org/10.1017/S0962492904000194) [[preprint]](http://arnold-neumaier.at/ms/glopt03.pdf)
 6. Schichl, H. and Neumaier, A. (2005). Interval analysis on directed
    acyclic graphs for global optimization. *J. Global Optim.* 33(4),
-   541–562. <https://doi.org/10.1007/s10898-004-0937-z>
+   541–562. [doi:10.1007/s10898-004-0937-z](https://doi.org/10.1007/s10898-004-0937-z)
 7. Granvilliers, L. and Benhamou, F. (2006). Algorithm 852: realpaver.
    *ACM Trans. Math. Software* 32(1), 138–156.
-   <https://doi.org/10.1145/1132973.1132980>
+   [doi:10.1145/1132973.1132980](https://doi.org/10.1145/1132973.1132980)
 8. Benhamou, F., Goualard, F., Granvilliers, L. and Puget, J.-F.
    (1999). Revising hull and box consistency. In *Proc. ICLP 1999*,
    pp. 230–244.
 9. Merlet, J.-P. (2001). A parser for the interval evaluation of
    analytical functions and its application to engineering problems.
    *J. Symb. Comput.* 31(4), 475–486.
-   <https://doi.org/10.1006/jsco.2000.0431>
+   [doi:10.1006/jsco.2000.0431](https://doi.org/10.1006/jsco.2000.0431)
 10. Merlet, J.-P. (2009). Interval analysis and robotics. In *Robotics
     Research (ISRR)*, STAR 66, Springer, pp. 147–156.
-    <https://doi.org/10.1007/978-3-642-14743-2_13>
+    [doi:10.1007/978-3-642-14743-2_13](https://doi.org/10.1007/978-3-642-14743-2_13)
 11. Sanders, D. P., Benet, L. and contributors (2014–). JuliaIntervals
-    packages (MIT). <https://juliaintervals.github.io/>
+    packages (MIT). [juliaintervals.github.io/](https://juliaintervals.github.io/)
 12. IEEE Standard 1788-2015, *IEEE Standard for Interval Arithmetic*.
-    <https://standards.ieee.org/standard/1788-2015.html>
+    [standards.ieee.org/standard/1788-2015.html](https://standards.ieee.org/standard/1788-2015.html)
 13. Shcherbina, O., Neumaier, A., Sam-Haroud, D., Vu, X.-H. and
     Nguyen, T.-V. (2003). Benchmarking global optimization and
     constraint satisfaction codes. In *COCOS 2002*, LNCS 2861,
     Springer, pp. 211–222.
-    <https://doi.org/10.1007/978-3-540-39901-8_16>
+    [doi:10.1007/978-3-540-39901-8_16](https://doi.org/10.1007/978-3-540-39901-8_16)
 14. Neumaier, A., Shcherbina, O., Huyer, W. and Vinkó, T. (2005). A
     comparison of complete global optimization solvers. *Math.
     Programming* 103(2), 335–356.
-    <https://doi.org/10.1007/s10107-005-0585-4>
+    [doi:10.1007/s10107-005-0585-4](https://doi.org/10.1007/s10107-005-0585-4)
 
 Local PDFs: `http://arnold-neumaier.at/ms/glopt03.pdf`,
 `http://arnold-neumaier.at/ms/dag.pdf`,

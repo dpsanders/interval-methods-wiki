@@ -235,7 +235,7 @@ Book-keeping points:
 ### Implementations
 
 - **EAGO.jl** (MIT licence) --- Julia implementation of generalized
-  McCormick with subgradient propagation. <https://github.com/PSORLab/EAGO.jl>.
+  McCormick with subgradient propagation. [github.com/PSORLab/EAGO.jl](https://github.com/PSORLab/EAGO.jl).
 - **MC++** (Chachuat). C++ reference; non-MIT licence, so we work from the
   papers.
 

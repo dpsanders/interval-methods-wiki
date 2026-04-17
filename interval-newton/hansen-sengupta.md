@@ -196,26 +196,26 @@ itself covers both.
 1. Hansen, E. and Sengupta, S. (1981). Bounding solutions of systems
    of equations using interval analysis. *BIT Numerical Mathematics*
    21, 203--211. Original paper.
-   <https://doi.org/10.1007/BF01933165>
+   [doi:10.1007/BF01933165](https://doi.org/10.1007/BF01933165)
 2. Hansen, E. R. (1978). A globally convergent interval method for
    computing and bounding real roots. *BIT* 18, 415--424. Precursor
-   with extended division. <https://doi.org/10.1007/BF01932020>
+   with extended division. [doi:10.1007/BF01932020](https://doi.org/10.1007/BF01932020)
 3. Neumaier, A. (1990). *Interval Methods for Systems of Equations*.
    Cambridge University Press. §5.5 --- definitive modern account.
 4. Kearfott, R. B. (1990). Preconditioners for the interval
    Gauss--Seidel method. *SIAM J. Numer. Anal.* 27, 804--822.
-   <https://doi.org/10.1137/0727047>
+   [doi:10.1137/0727047](https://doi.org/10.1137/0727047) [[preprint]](https://interval.louisiana.edu/preprints/1988-or-1989-preconditioner-technical-report.pdf)
 5. Kearfott, R. B. (1996). *Rigorous Global Search: Continuous
    Problems*. Kluwer. Ch. 6; GlobSol uses a
    Hansen--Sengupta/Gauss--Seidel hybrid.
-   <https://doi.org/10.1007/978-1-4757-2495-0>
+   [doi:10.1007/978-1-4757-2495-0](https://doi.org/10.1007/978-1-4757-2495-0)
 6. Hansen, E. and Walster, G. W. (2003). *Global Optimization Using
    Interval Analysis*, 2nd ed. Marcel Dekker. Extensive coverage of
    Hansen's operator inside global optimisation.
 7. Rump, S. M. (2010). Verification methods: rigorous results using
    floating-point arithmetic. *Acta Numerica* 19, 287--449. §10 on
    verified linear solves; §13 on nonlinear systems.
-   <https://doi.org/10.1017/S096249291000005X>
+   [doi:10.1017/S096249291000005X](https://doi.org/10.1017/S096249291000005X) [[preprint]](https://www.tuhh.de/ti3/paper/rump/Ru10.pdf)
 
 Local PDFs:
 

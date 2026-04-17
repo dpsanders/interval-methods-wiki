@@ -249,31 +249,31 @@ Two things worth noting:
 
 1. Kearfott, R. B. (1990). Preconditioners for the interval
    Gauss--Seidel method. *SIAM J. Numer. Anal.* 27(4), 804--822.
-   Foundational. <https://doi.org/10.1137/0727047>
+   Foundational. [doi:10.1137/0727047](https://doi.org/10.1137/0727047) [[preprint]](https://interval.louisiana.edu/preprints/1988-or-1989-preconditioner-technical-report.pdf)
 2. Kearfott, R. B., Hu, C., and Novoa III, M. (1991). A review of
    preconditioners for the interval Gauss--Seidel method. *Interval
    Computations* 1, 59--85. Family of preconditioners and comparison.
 3. Kearfott, R. B. (1996). *Rigorous Global Search: Continuous
    Problems*. Kluwer Academic Publishers. GlobSol chapter uses the
    width-optimal preconditioner as its default.
-   <https://doi.org/10.1007/978-1-4757-2495-0>
+   [doi:10.1007/978-1-4757-2495-0](https://doi.org/10.1007/978-1-4757-2495-0)
 4. Kearfott, R. B. (2005). A new, pivotal, preconditioner for the
    interval Gauss--Seidel method. *Reliable Computing* (S-preconditioner
-   variant).
+   variant). [[preprint]](https://interval.louisiana.edu/preprints/2005_new_S_preconditioner.as_submitted.pdf)
 5. Hansen, E. and Sengupta, S. (1981). Bounding solutions of systems
    of equations using interval analysis. *BIT Numerical Mathematics*
-   21, 203--211. <https://doi.org/10.1007/BF01933165>
+   21, 203--211. [doi:10.1007/BF01933165](https://doi.org/10.1007/BF01933165)
 6. Neumaier, A. (1990). *Interval Methods for Systems of Equations*.
    Cambridge University Press. §5.5 and §5.6 cover Gauss--Seidel and
    general row-preconditioned operators.
 7. Rump, S. M. (2010). Verification methods: rigorous results using
    floating-point arithmetic. *Acta Numerica* 19, 287--449.
    $\varepsilon$-inflation and verified linear solves.
-   <https://doi.org/10.1017/S096249291000005X>
+   [doi:10.1017/S096249291000005X](https://doi.org/10.1017/S096249291000005X) [[preprint]](https://www.tuhh.de/ti3/paper/rump/Ru10.pdf)
 8. Gau, C. Y. and Stadtherr, M. A. (2002). New interval methodologies
    for reliable chemical process modeling. *Comput. Chem. Eng.* 26(6),
    827--840. Practical LP-based preconditioners for wide boxes.
-   <https://doi.org/10.1016/S0098-1354(02)00006-1>
+   [doi:10.1016/S0098-1354(02)00006-1](https://doi.org/10.1016/S0098-1354(02)00006-1)
 9. Hansen, E. R. and Walster, G. W. (2003). *Global Optimization Using
    Interval Analysis*, 2nd ed. Marcel Dekker. Ch. 9 on linear systems.
 

@@ -221,7 +221,7 @@ return [extract_min L . lb, fub]
 
 7. **Kearfott, R. B., and Du, K. (1994)**. "The cluster problem in
    global optimization: the univariate case." *Computing Supplementum*
-   **9**, 117–127.
+   **9**, 117–127. [[preprint]](https://interval.louisiana.edu/preprints/multcluster.pdf)
 
 8. **Neumaier, A. (2004)**. "Complete search in continuous global
    optimization and constraint satisfaction." *Acta Numerica* **13**,

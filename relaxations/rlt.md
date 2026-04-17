@@ -206,10 +206,10 @@ the gap.
 9. F. Domes and A. Neumaier, "Linear and parabolic relaxations for
    quadratic constraints", *J. Global Optim.* 50(3), 543-574 (2011).
    doi:10.1007/s10898-010-9615-8. Rigorous outer approximations for
-   quadratic constraints used in COCONUT.
+   quadratic constraints used in COCONUT. [[preprint]](http://arnold-neumaier.at/ms/QuadRel.pdf)
 10. F. Domes and A. Neumaier, "Rigorous filtering using linear
     relaxations", *J. Global Optim.* 53(3), 441-473 (2012).
-    doi:10.1007/s10898-011-9722-1. Outward-rounded LP-based box reduction.
+    doi:10.1007/s10898-011-9722-1. Outward-rounded LP-based box reduction. [[preprint]](http://arnold-neumaier.at/ms/linearcsp.pdf)
 11. H.D. Sherali and W.P. Adams, *A Reformulation-Linearization Technique
     for Solving Discrete and Continuous Nonconvex Problems*, Kluwer
     (1999). Book-length reference.

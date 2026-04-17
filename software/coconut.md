@@ -188,29 +188,29 @@ online documentation.
 
 1. Neumaier, A. (2004). Complete search in continuous global
    optimization and constraint satisfaction. *Acta Numerica* 13,
-   271–369. <https://doi.org/10.1017/S0962492904000194>
+   271–369. [doi:10.1017/S0962492904000194](https://doi.org/10.1017/S0962492904000194) [[preprint]](http://arnold-neumaier.at/ms/glopt03.pdf)
 2. Schichl, H. and Neumaier, A. (2005). Interval analysis on directed
    acyclic graphs for global optimization. *J. Global Optim.* 33(4),
-   541–562. <https://doi.org/10.1007/s10898-004-0937-z>
+   541–562. [doi:10.1007/s10898-004-0937-z](https://doi.org/10.1007/s10898-004-0937-z)
 3. Schichl, H., Markót, M. C. and Neumaier, A. (2014). Exclusion
    regions for optimization problems. *J. Global Optim.* 59(2–3),
-   569–595. <https://doi.org/10.1007/s10898-014-0137-7>
+   569–595. [doi:10.1007/s10898-014-0137-7](https://doi.org/10.1007/s10898-014-0137-7)
 4. Neumaier, A., Shcherbina, O., Huyer, W. and Vinkó, T. (2005). A
    comparison of complete global optimization solvers. *Math.
    Programming* 103(2), 335–356.
-   <https://doi.org/10.1007/s10107-005-0585-4>
+   [doi:10.1007/s10107-005-0585-4](https://doi.org/10.1007/s10107-005-0585-4)
 5. Schichl, H. and Neumaier, A. (2004). Exclusion regions for systems
    of equations. *SIAM J. Numer. Anal.* 42(1), 383–408.
-   <https://doi.org/10.1137/S0036142902418898>
+   [doi:10.1137/S0036142902418898](https://doi.org/10.1137/S0036142902418898) [[preprint]](http://arnold-neumaier.at/ms/excl.pdf)
 6. Shcherbina, O., Neumaier, A., Sam-Haroud, D., Vu, X.-H. and
    Nguyen, T.-V. (2003). Benchmarking global optimization and
    constraint satisfaction codes. In *Global Optimization and
    Constraint Satisfaction (COCOS 2002)*, LNCS 2861, Springer,
-   pp. 211–222. <https://doi.org/10.1007/978-3-540-39901-8_16>
+   pp. 211–222. [doi:10.1007/978-3-540-39901-8_16](https://doi.org/10.1007/978-3-540-39901-8_16)
 7. COCONUT project page:
-   <https://www.mat.univie.ac.at/~neum/glopt/coconut/>
+   [www.mat.univie.ac.at/~neum/glopt/coconut/](https://www.mat.univie.ac.at/~neum/glopt/coconut/)
 8. COCONUT Benchmark:
-   <https://arnold-neumaier.at/glopt/coconut/benchmark.html>
+   [arnold-neumaier.at/glopt/coconut/benchmark.html](https://arnold-neumaier.at/glopt/coconut/benchmark.html)
 
 Local PDFs: `http://arnold-neumaier.at/ms/glopt03.pdf`,
 `http://arnold-neumaier.at/ms/cpaior2013.pdf`.

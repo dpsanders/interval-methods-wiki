@@ -209,26 +209,26 @@ research but rarely vendored into proprietary codebases.
 
 1. Chabert, G. and Jaulin, L. (2009). Contractor programming.
    *Artificial Intelligence* 173(11), 1079–1100.
-   <https://doi.org/10.1016/j.artint.2009.03.002>
+   [doi:10.1016/j.artint.2009.03.002](https://doi.org/10.1016/j.artint.2009.03.002)
 2. Trombettoni, G., Araya, I., Neveu, B. and Chabert, G. (2011). Inner
    regions and interval linearizations for global optimization. In
    *Proc. AAAI* 25, 99–104.
 3. Neveu, B., Trombettoni, G. and Araya, I. (2015). Adaptive
    Constructive Interval Disjunction: algorithms and experiments.
    *Constraints* 20(4), 452–467.
-   <https://doi.org/10.1007/s10601-015-9180-3>
+   [doi:10.1007/s10601-015-9180-3](https://doi.org/10.1007/s10601-015-9180-3)
 4. Benhamou, F., Goualard, F., Granvilliers, L. and Puget, J.-F. (1999).
    Revising hull and box consistency. In *Proc. 16th International
    Conference on Logic Programming (ICLP)*, MIT Press, pp. 230–244.
 5. Ninin, J., Messine, F. and Hansen, P. (2015). A reliable affine
    relaxation method for global optimization. *4OR* 13(3), 247–277.
-   <https://doi.org/10.1007/s10288-014-0269-0>
+   [doi:10.1007/s10288-014-0269-0](https://doi.org/10.1007/s10288-014-0269-0)
 6. Araya, I., Trombettoni, G. and Neveu, B. (2010). Exploiting
    monotonicity in interval constraint propagation. In *Proc. AAAI* 24,
    9–14.
-7. IBEX project — home page <http://www.ibex-lib.org/>, documentation
-   <http://www.ibex-lib.org/doc/index.html>, source (LGPL v3, *not
-   read*) <https://github.com/ibex-team/ibex-lib>.
+7. IBEX project — home page [www.ibex-lib.org/](http://www.ibex-lib.org/), documentation
+   [www.ibex-lib.org/doc/index.html](http://www.ibex-lib.org/doc/index.html), source (LGPL v3, *not
+   read*) [github.com/ibex-team/ibex-lib](https://github.com/ibex-team/ibex-lib).
 
 Local PDFs: none (IBEX papers not downloaded in this session; network
 blocked).

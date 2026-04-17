@@ -224,7 +224,7 @@ This is the skeleton of Ninin-Messine-Hansen [4].
 8. H. Schichl and A. Neumaier, "Interval analysis on directed acyclic
    graphs for global optimization", *J. Global Optim.* 33(4), 541-562
    (2005). doi:10.1007/s10898-005-0937-x. Companion DAG-propagation
-   framework; handles reduced-cost tightening from LP relaxations.
+   framework; handles reduced-cost tightening from LP relaxations. [[preprint]](http://arnold-neumaier.at/ms/dag.pdf)
 9. A. Baharev, F. Domes, A. Neumaier, "A robust approach for finding all
    well-separated solutions of sparse systems of nonlinear equations",
    *Numer. Algorithms* 76(1), 163-189 (2017).

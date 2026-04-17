@@ -199,7 +199,7 @@ exploding uses all five.
 4. H. Schichl and A. Neumaier, "Exclusion regions for systems of
    equations", *SIAM J. Numer. Anal.* 42(1), 383-408 (2005).
    doi:10.1137/S0036142902418023. The main paper for exclusion regions;
-   refines Krawczyk and Kantorovich-style tests.
+   refines Krawczyk and Kantorovich-style tests. [[preprint]](http://arnold-neumaier.at/ms/excl.pdf)
 5. S.M. Rump, "Verification methods: Rigorous results using floating-point
    arithmetic", *Acta Numerica* 19, 287-449 (2010).
    doi:10.1017/S096249291000005X. Full reference for Krawczyk /
@@ -224,7 +224,7 @@ exploding uses all five.
 13. E. Baumann, "Optimal centered forms", *BIT* 28(1), 80-87 (1988).
     doi:10.1007/BF01934696.
 14. R.B. Kearfott and K. Du, "The cluster problem in global optimization:
-    the univariate case", *Computing Suppl.* 9, 117-127 (1993).
+    the univariate case", *Computing Suppl.* 9, 117-127 (1993). [[preprint]](https://interval.louisiana.edu/preprints/multcluster.pdf)
 15. H. Schichl, M.C. Markot, A. Neumaier, "Exclusion regions for
     optimization problems", *J. Global Optim.* 59(2-3), 569-595 (2014).
     doi:10.1007/s10898-014-0145-7. Extends [4] from equation-solving to

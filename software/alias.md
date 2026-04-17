@@ -119,22 +119,22 @@ OSI sense. By this survey's rule we work only from the INRIA manual
 1. Merlet, J.-P. (2001). A parser for the interval evaluation of
    analytical functions and its application to engineering problems.
    *Journal of Symbolic Computation* 31(4), 475–486.
-   <https://doi.org/10.1006/jsco.2000.0431>
+   [doi:10.1006/jsco.2000.0431](https://doi.org/10.1006/jsco.2000.0431)
 2. Merlet, J.-P. ALIAS manual — an interval analysis library. INRIA
    technical report / online manual.
-   <https://www-sop.inria.fr/hephaistos/developpements/main.html>
+   [www-sop.inria.fr/hephaistos/developpements/main.html](https://www-sop.inria.fr/hephaistos/developpements/main.html)
 3. Merlet, J.-P. (2009). Interval analysis and robotics. In *Robotics
    Research: Results of the 13th International Symposium ISRR*, STAR
    66, Springer, pp. 147–156.
-   <https://doi.org/10.1007/978-3-642-14743-2_13>
+   [doi:10.1007/978-3-642-14743-2_13](https://doi.org/10.1007/978-3-642-14743-2_13)
 4. Merlet, J.-P. (2000). *Parallel Robots*. Kluwer Academic. (Background
    on the kinematic problems ALIAS is tuned for.)
 5. Knüppel, O. (1994). PROFIL/BIAS — a fast interval library.
    *Computing* 53(3–4), 277–287.
-   <https://doi.org/10.1007/BF02307379>. BIAS/Profil page:
-   <http://www.ti3.tu-harburg.de/Software/PROFILEnglisch.html>.
+   [doi:10.1007/BF02307379](https://doi.org/10.1007/BF02307379). BIAS/Profil page:
+   [www.ti3.tu-harburg.de/Software/PROFILEnglisch.html](http://www.ti3.tu-harburg.de/Software/PROFILEnglisch.html).
 6. ALIAS page (archived):
-   <https://www-sop.inria.fr/coprin/logiciels/ALIAS/>.
+   [www-sop.inria.fr/coprin/logiciels/ALIAS/](https://www-sop.inria.fr/coprin/logiciels/ALIAS/).
 
 Local PDFs: none (ALIAS/Merlet papers not downloaded in this session;
 network blocked).

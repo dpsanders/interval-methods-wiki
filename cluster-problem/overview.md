@@ -144,7 +144,7 @@ the higher-order forms and verification strategies used in practice.
    the univariate case", *Computing Suppl.* 9, 117-127 (1993). Univariate
    trichotomy at orders $\alpha < 2$, $\alpha = 2$, $\alpha > 2$; explicit
    bound $N = \lfloor\sqrt{2K/\mu_1}\sqrt{\epsilon^{\alpha-2}}\rfloor + 1$
-   for interior minima at a subdivision vertex.
+   for interior minima at a subdivision vertex. [[preprint]](https://interval.louisiana.edu/preprints/multcluster.pdf)
 2. K. Du and R.B. Kearfott, "The cluster problem in multivariate global
    optimization", *J. Global Optim.* 5(3), 253-265 (1994).
    doi:10.1007/BF01096455. Multivariate generalization with
@@ -160,7 +160,7 @@ the higher-order forms and verification strategies used in practice.
    doi:10.1137/S0036142902418023. Section 3 gives the $k=1$ vs $k=2$
    cluster-size comparison ($C^n/\det F'(\mathbf{x}^*)$ vs
    $(C\epsilon)^n/\det F'(\mathbf{x}^*)$) and builds the exclusion-region
-   remedy.
+   remedy. [[preprint]](http://arnold-neumaier.at/ms/excl.pdf)
 5. A. Wechsung, S.D. Schaber, P.I. Barton, "The cluster problem revisited",
    *J. Global Optim.* 58(3), 429-438 (2014).
    doi:10.1007/s10898-013-0059-9. Sharpens the analysis for convex

@@ -217,20 +217,20 @@ branch-and-bound setting; it is a **contractor-with-certificate** [8]:
    definition of the interval Newton operator (Ch. 7).
 2. Moore, R. E. (1977). A test for existence of solutions to nonlinear
    systems. *SIAM J. Numer. Anal.* 14, 611--615.
-   <https://doi.org/10.1137/0714040>
+   [doi:10.1137/0714040](https://doi.org/10.1137/0714040)
 3. Kahan, W. M. (1968). A more complete interval arithmetic. Lecture
    notes, U. Michigan. Extended division.
 4. Krawczyk, R. (1969). Newton-Algorithmen zur Bestimmung von
    Nullstellen mit Fehlerschranken. *Computing* 4, 187--201.
-   <https://doi.org/10.1007/BF02234767>
+   [doi:10.1007/BF02234767](https://doi.org/10.1007/BF02234767)
 5. Hansen, E. R. (1978). A globally convergent interval method for
    computing and bounding real roots. *BIT Numerical Mathematics* 18,
    415--424. Extended-division splitting.
-   <https://doi.org/10.1007/BF01932020>
+   [doi:10.1007/BF01932020](https://doi.org/10.1007/BF01932020)
 6. Moore, R. E. (1979). *Methods and Applications of Interval
    Analysis*. SIAM Studies in Applied Mathematics 2. Extended
    discussion of univariate and multivariate interval Newton.
-   <https://doi.org/10.1137/1.9781611970906>
+   [doi:10.1137/1.9781611970906](https://doi.org/10.1137/1.9781611970906)
 7. Neumaier, A. (1990). *Interval Methods for Systems of Equations*.
    Cambridge University Press. Chapter 5 is the canonical reference
    --- Thm 5.1.7 (quadratic convergence), §5.3 (extended division and
@@ -238,12 +238,12 @@ branch-and-bound setting; it is a **contractor-with-certificate** [8]:
 8. Kearfott, R. B. (1996). *Rigorous Global Search: Continuous
    Problems*. Kluwer. Chapter 1 situates the operator inside
    branch-and-bound; Chapter 6 gives the pseudocode used in GlobSol.
-   <https://doi.org/10.1007/978-1-4757-2495-0>
+   [doi:10.1007/978-1-4757-2495-0](https://doi.org/10.1007/978-1-4757-2495-0)
 9. Rump, S. M. (2010). Verification methods: rigorous results using
    floating-point arithmetic. *Acta Numerica* 19, 287--449. §13
    (nonlinear problems) contains Thm 13.2 (interval Newton) and
    Thm 13.3 (Krawczyk-form verification).
-   <https://doi.org/10.1017/S096249291000005X>
+   [doi:10.1017/S096249291000005X](https://doi.org/10.1017/S096249291000005X) [[preprint]](https://www.tuhh.de/ti3/paper/rump/Ru10.pdf)
 10. Alefeld, G. and Herzberger, J. (1983). *Introduction to Interval
     Computations*. Academic Press. Chapter 19 on interval Newton.
 

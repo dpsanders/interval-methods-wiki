@@ -212,11 +212,11 @@ GlobSol and COCONUT.
 
 1. Moore, R. E. (1977). A test for existence of solutions to nonlinear
    systems. *SIAM J. Numer. Anal.* 14, 611--615.
-   <https://doi.org/10.1137/0714040>
+   [doi:10.1137/0714040](https://doi.org/10.1137/0714040)
 2. Moore, R. E. and Kioustelidis, J. B. (1980). A simple test for
    accuracy of approximate solutions to nonlinear (or linear) systems.
    *SIAM J. Numer. Anal.* 17, 521--529.
-   <https://doi.org/10.1137/0717044>
+   [doi:10.1137/0717044](https://doi.org/10.1137/0717044)
 3. Kahan, W. M. (1968). A more complete interval arithmetic. Lecture
    notes, U. Michigan. Kahan's univariate test.
 4. Rump, S. M. (1983). Solving algebraic problems with high accuracy.
@@ -225,34 +225,34 @@ GlobSol and COCONUT.
    idea, INTLAB ancestor.
 5. Rump, S. M. (1999). INTLAB --- INTerval LABoratory. In T. Csendes,
    ed., *Developments in Reliable Computing*, Kluwer, 77--104.
-   <https://doi.org/10.1007/978-94-017-1247-7_7>
+   [doi:10.1007/978-94-017-1247-7_7](https://doi.org/10.1007/978-94-017-1247-7_7)
 6. Rump, S. M. (2010). Verification methods: rigorous results using
    floating-point arithmetic. *Acta Numerica* 19, 287--449. §13;
    Theorem 13.3 is Krawczyk existence/uniqueness; Algorithm 13.4 is
    `verifynlss`; §13.2--13.3 cover multiple zeros.
-   <https://doi.org/10.1017/S096249291000005X>
+   [doi:10.1017/S096249291000005X](https://doi.org/10.1017/S096249291000005X) [[preprint]](https://www.tuhh.de/ti3/paper/rump/Ru10.pdf)
 7. Frommer, A. and Lang, B. (2005). Existence tests for solutions of
    nonlinear equations using Borsuk's theorem. *SIAM J. Numer. Anal.*
-   43, 1348--1361. <https://doi.org/10.1137/S0036142903438788>
+   43, 1348--1361. [doi:10.1137/S0036142903438788](https://doi.org/10.1137/S0036142903438788)
 8. Neumaier, A. (1990). *Interval Methods for Systems of Equations*.
    Cambridge University Press. §5.1--5.7; Thm 5.1.8 is Moore's
    existence/uniqueness; §5.6 the spectral-radius form.
 9. Kearfott, R. B. (1996). *Rigorous Global Search: Continuous
    Problems*. Kluwer. Ch. 6 on existence/uniqueness inside GlobSol.
-   <https://doi.org/10.1007/978-1-4757-2495-0>
+   [doi:10.1007/978-1-4757-2495-0](https://doi.org/10.1007/978-1-4757-2495-0)
 10. Frommer, A., Hoxha, F., and Lang, B. (2007). Proving the existence
     of zeros using the topological degree and interval arithmetic.
     *J. Comput. Appl. Math.* 199, 397--402.
-    <https://doi.org/10.1016/j.cam.2005.08.049>
+    [doi:10.1016/j.cam.2005.08.049](https://doi.org/10.1016/j.cam.2005.08.049)
 11. Alefeld, G., Frommer, A., Heindl, G., and Mayer, J. (2004). On the
     existence theorems of Kantorovich, Moore and Miranda. *Computing
     Supp.* 15, 21--33.
-    <https://doi.org/10.1007/978-3-7091-0651-1_2>
+    [doi:10.1007/978-3-7091-0651-1_2](https://doi.org/10.1007/978-3-7091-0651-1_2)
 12. Schichl, H. and Neumaier, A. (2005). Exclusion regions for systems
     of equations. *SIAM J. Numer. Anal.* 42(1), 383--408. Krawczyk-
     and Kantorovich-based uniqueness/exclusion refinements that
     eliminate the cluster effect.
-    <https://doi.org/10.1137/S0036142902418898>
+    [doi:10.1137/S0036142902418898](https://doi.org/10.1137/S0036142902418898) [[preprint]](http://arnold-neumaier.at/ms/excl.pdf)
 
 Local PDFs:
 

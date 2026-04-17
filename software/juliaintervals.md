@@ -232,35 +232,35 @@ code as of late 2024 / early 2025.
 
 1. Sanders, D. P., Benet, L. and contributors. `IntervalArithmetic.jl`
    and `IntervalOptimisation.jl`, JuliaIntervals organisation, 2014–
-   present. <https://github.com/JuliaIntervals/IntervalArithmetic.jl>,
-   <https://github.com/JuliaIntervals/IntervalOptimisation.jl>. MIT
+   present. [github.com/JuliaIntervals/IntervalArithmetic.jl](https://github.com/JuliaIntervals/IntervalArithmetic.jl),
+   [github.com/JuliaIntervals/IntervalOptimisation.jl](https://github.com/JuliaIntervals/IntervalOptimisation.jl). MIT
    licence.
 2. JuliaIntervals. `IntervalRootFinding.jl`.
-   <https://github.com/JuliaIntervals/IntervalRootFinding.jl>. MIT.
+   [github.com/JuliaIntervals/IntervalRootFinding.jl](https://github.com/JuliaIntervals/IntervalRootFinding.jl). MIT.
 3. IEEE Standard 1788-2015, *IEEE Standard for Interval Arithmetic*,
    IEEE Computer Society, 2015.
-   <https://standards.ieee.org/standard/1788-2015.html>
+   [standards.ieee.org/standard/1788-2015.html](https://standards.ieee.org/standard/1788-2015.html)
 4. Benet, L., Sanders, D. P. and contributors. `TaylorModels.jl`,
-   JuliaIntervals. <https://github.com/JuliaIntervals/TaylorModels.jl>.
+   JuliaIntervals. [github.com/JuliaIntervals/TaylorModels.jl](https://github.com/JuliaIntervals/TaylorModels.jl).
    MIT.
 5. Benet, L. and Sanders, D. P. (2019). TaylorSeries.jl: Taylor
    expansions in one and several variables in Julia. *Journal of Open
-   Source Software* 4(36), 1043. <https://doi.org/10.21105/joss.01043>.
-   Source: <https://github.com/JuliaDiff/TaylorSeries.jl>. MIT.
+   Source Software* 4(36), 1043. [doi:10.21105/joss.01043](https://doi.org/10.21105/joss.01043).
+   Source: [github.com/JuliaDiff/TaylorSeries.jl](https://github.com/JuliaDiff/TaylorSeries.jl). MIT.
 6. Revels, J., Lubin, M. and Papamarkou, T. (2016). Forward-mode
    automatic differentiation in Julia. *arXiv:1607.07892*.
-   <https://github.com/JuliaDiff/ForwardDiff.jl>. MIT.
+   [github.com/JuliaDiff/ForwardDiff.jl](https://github.com/JuliaDiff/ForwardDiff.jl). MIT.
 7. Makino, K. and Berz, M. (1996). Remainder differential algebras
    and their applications. In *Computational Differentiation: Techniques,
    Applications, and Tools*, SIAM, pp. 63–74.
 8. Berz, M. and Makino, K. (1998). Verified integration of ODEs and
    flows using differential algebraic methods on high-order Taylor
    models. *Reliable Computing* 4(4), 361–369.
-   <https://doi.org/10.1023/A:1024467732637>
+   [doi:10.1023/A:1024467732637](https://doi.org/10.1023/A:1024467732637)
 9. Revol, N. and Théveny, P. (2013). Numerical reproducibility and
    parallel computations: issues for interval algorithms. *IEEE
    Trans. Computers* 63(8), 1915–1924.
-   <https://doi.org/10.1109/TC.2013.94>
+   [doi:10.1109/TC.2013.94](https://doi.org/10.1109/TC.2013.94)
 10. JuliaIntervals home page and tutorials:
-    <https://juliaintervals.github.io/>.
+    [juliaintervals.github.io/](https://juliaintervals.github.io/).
 

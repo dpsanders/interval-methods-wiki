@@ -237,6 +237,6 @@ constant.
 6. H. Schichl, A. Neumaier, "Interval analysis on directed acyclic graphs
    for global optimization", *J. Global Optim.* 33 (2005), 541–562.
    https://doi.org/10.1007/s10898-005-0937-x
-   (author preprint: https://www.mat.univie.ac.at/~neum/ms/daggo.pdf)
+   (author preprint: https://www.mat.univie.ac.at/~neum/ms/daggo.pdf) [[preprint]](http://arnold-neumaier.at/ms/dag.pdf)
 
 - PDF (local): http://arnold-neumaier.at/ms/dag.pdf

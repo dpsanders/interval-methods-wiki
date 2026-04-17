@@ -137,7 +137,7 @@ the published papers [1, 3, 5] and the user manual [6].
 1. Granvilliers, L. and Benhamou, F. (2006). Algorithm 852: realpaver —
    an interval solver using constraint satisfaction techniques.
    *ACM Trans. Math. Software* 32(1), 138–156.
-   <https://doi.org/10.1145/1132973.1132980>
+   [doi:10.1145/1132973.1132980](https://doi.org/10.1145/1132973.1132980)
 2. Granvilliers, L. (2004). RealPaver user's manual — solving nonlinear
    constraints by interval computations. Technical report, Université
    de Nantes.
@@ -147,14 +147,14 @@ the published papers [1, 3, 5] and the user manual [6].
    pp. 230–244.
 4. Schichl, H. and Neumaier, A. (2005). Interval analysis on directed
    acyclic graphs for global optimization. *J. Global Optim.* 33(4),
-   541–562. <https://doi.org/10.1007/s10898-004-0937-z>
+   541–562. [doi:10.1007/s10898-004-0937-z](https://doi.org/10.1007/s10898-004-0937-z)
 5. Goualard, F. (2000). On considering an interval constraint solving
    algorithm as a free-steering nonlinear Gauss–Seidel procedure.
    *Constraints* 5(1), 193–208.
-   <https://doi.org/10.1023/A:1009894601143>
+   [doi:10.1023/A:1009894601143](https://doi.org/10.1023/A:1009894601143)
 6. realpaver home page:
-   <https://pagesperso.ls2n.fr/~granvilliers-l/realpaver/>.
-   Source (LGPL, *not read*): <https://github.com/lgranvil/realpaver>.
+   [pagesperso.ls2n.fr/~granvilliers-l/realpaver/](https://pagesperso.ls2n.fr/~granvilliers-l/realpaver/).
+   Source (LGPL, *not read*): [github.com/lgranvil/realpaver](https://github.com/lgranvil/realpaver).
 
 Local PDFs: none (realpaver papers not downloaded in this session;
 network blocked).

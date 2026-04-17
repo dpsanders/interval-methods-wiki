@@ -208,34 +208,34 @@ prefers Gauss--Seidel.
 
 1. Krawczyk, R. (1969). Newton-Algorithmen zur Bestimmung von
    Nullstellen mit Fehlerschranken. *Computing* 4, 187--201. Original
-   paper. <https://doi.org/10.1007/BF02234767>
+   paper. [doi:10.1007/BF02234767](https://doi.org/10.1007/BF02234767)
 2. Moore, R. E. (1977). A test for existence of solutions to nonlinear
    systems. *SIAM J. Numer. Anal.* 14, 611--615.
-   <https://doi.org/10.1137/0714040>
+   [doi:10.1137/0714040](https://doi.org/10.1137/0714040)
 3. Rall, L. B. (1981). A comparison of the existence theorems of
    Kantorovich and Moore. *SIAM J. Numer. Anal.* 18, 494--505.
-   <https://doi.org/10.1137/0718032>
+   [doi:10.1137/0718032](https://doi.org/10.1137/0718032)
 4. Shearer, J. M. and Wolfe, M. A. (1985). An improved form of the
    Krawczyk--Moore algorithm. *Appl. Math. Comput.* 17, 229--239.
-   <https://doi.org/10.1016/0096-3003(85)90029-7>
+   [doi:10.1016/0096-3003(85)90029-7](https://doi.org/10.1016/0096-3003(85)90029-7)
 5. Neumaier, A. (1990). *Interval Methods for Systems of Equations*.
    Cambridge University Press. §5.4 on Krawczyk; Thm 5.4.8 on
    convergence; §5.5 on preconditioners.
 6. Kearfott, R. B. (1990). Preconditioners for the interval
    Gauss--Seidel method. *SIAM J. Numer. Anal.* 27, 804--822.
-   <https://doi.org/10.1137/0727047>
+   [doi:10.1137/0727047](https://doi.org/10.1137/0727047) [[preprint]](https://interval.louisiana.edu/preprints/1988-or-1989-preconditioner-technical-report.pdf)
 7. Kearfott, R. B., Hu, C., and Novoa III, M. (1991). A review of
    preconditioners for the interval Gauss--Seidel method. *Interval
    Computations* 1, 59--85.
 8. Kearfott, R. B. (1996). *Rigorous Global Search: Continuous
    Problems*. Kluwer. Uses Krawczyk as a fallback when preconditioned
    Gauss--Seidel is too expensive.
-   <https://doi.org/10.1007/978-1-4757-2495-0>
+   [doi:10.1007/978-1-4757-2495-0](https://doi.org/10.1007/978-1-4757-2495-0)
 9. Rump, S. M. (2010). Verification methods: rigorous results using
    floating-point arithmetic. *Acta Numerica* 19, 287--449. §13.
    Theorem 13.3 states Krawczyk verification; INTLAB `verifynlss` uses
    Krawczyk with $\varepsilon$-inflation.
-   <https://doi.org/10.1017/S096249291000005X>
+   [doi:10.1017/S096249291000005X](https://doi.org/10.1017/S096249291000005X) [[preprint]](https://www.tuhh.de/ti3/paper/rump/Ru10.pdf)
 
 Local PDFs:
 

@@ -212,7 +212,7 @@ cuts the cluster radius multiplicatively [3, §12].
    the univariate case", *Computing Suppl.* 9, 117-127 (1993). Original
    identification of the cluster; proves the trichotomy ($\alpha < 2$
    severe, $\alpha = 2$ constant $N > 1$, $\alpha > 2$ no cluster) via
-   Theorem 1 and Corollary 2.
+   Theorem 1 and Corollary 2. [[preprint]](https://interval.louisiana.edu/preprints/multcluster.pdf)
 2. K. Du and R.B. Kearfott, "The cluster problem in multivariate global
    optimization", *J. Global Optim.* 5(3), 253-265 (1994).
    doi:10.1007/BF01096455. Multivariate generalization with the explicit
@@ -228,7 +228,7 @@ cuts the cluster radius multiplicatively [3, §12].
    doi:10.1137/S0036142902418023. Proves the $k = 1$ vs $k = 2$ dichotomy
    for equation-solving clusters ($C^n/\det F'(\mathbf{x}^*)$ constant in
    $\epsilon$ but exponential in $n$ at $k=1$; $(C\epsilon)^n/\det
-   F'(\mathbf{x}^*)$ at $k=2$).
+   F'(\mathbf{x}^*)$ at $k=2$). [[preprint]](http://arnold-neumaier.at/ms/excl.pdf)
 5. A. Wechsung, S.D. Schaber, P.I. Barton, "The cluster problem revisited",
    *J. Global Optim.* 58(3), 429-438 (2014).
    doi:10.1007/s10898-013-0059-9. Separates first-kind from second-kind
