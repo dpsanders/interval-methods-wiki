@@ -16,7 +16,7 @@ no interior local minimum can be in $\mathbf{X}$ and the box is either
 reduced or split [1]; (4) an interval Newton (or Krawczyk, or
 Hansen–Sengupta [5]) step applied to $\nabla f = 0$ to narrow, prove
 uniqueness, or eliminate; (5) a local line-search or BFGS pass from
-$\operatorname{mid} \mathbf{X}$ to sharpen the upper bound
+$\mathrm{mid} \mathbf{X}$ to sharpen the upper bound
 $\overline{f}$. Boxes that survive all five are bisected and pushed
 back on the queue. The effect is that most boxes are eliminated
 without bisection, so the cluster problem is defeated and run-times
@@ -31,7 +31,7 @@ come within small constants of local optimisers on smooth problems
   with inclusion functions $F$, $\mathbf{G} = \nabla F$ (an
   $n$-vector of inclusions), and $H$ (an $n \times n$ interval matrix
   enclosing the Hessian $\nabla^2 f$).
-- $\mathbf{X}$ is the current box, $\mathbf{c} = \operatorname{mid}
+- $\mathbf{X}$ is the current box, $\mathbf{c} = \mathrm{mid}
   \mathbf{X}$, $\overline{f}$ the running upper bound on $f^* =
   \inf_{\mathbf{x} \in \mathbf{X}_0} f(\mathbf{x})$.
 - All arithmetic is outward-rounded interval arithmetic [8].
@@ -48,9 +48,9 @@ form). If $\inf F(\mathbf{X}) > \overline{f}$, discard. Otherwise keep
 $\underline{F} = \inf F(\mathbf{X})$.
 
 **Step 2 — midpoint sampling (upper bound).**
-Compute $\sup f(\operatorname{mid} \mathbf{X})$ with outward-rounded
+Compute $\sup f(\mathrm{mid} \mathbf{X})$ with outward-rounded
 arithmetic; update $\overline{f} \leftarrow \min(\overline{f}, \sup
-f(\operatorname{mid} \mathbf{X}))$. See `upper-bound-heuristics.md`.
+f(\mathrm{mid} \mathbf{X}))$. See `upper-bound-heuristics.md`.
 
 **Step 3 — monotonicity test.**
 Evaluate the interval gradient $\mathbf{G}(\mathbf{X})$. For each $i$:
@@ -105,7 +105,7 @@ Possible outcomes:
 See `../interval-newton/hansen-sengupta.md`.
 
 **Step 6 — upper-bound sharpening via local descent.**
-From $\mathbf{c} = \operatorname{mid} \mathbf{X}'$, run a few steps of
+From $\mathbf{c} = \mathrm{mid} \mathbf{X}'$, run a few steps of
 a floating-point local optimiser (steepest descent with a trust
 region, BFGS, or Nelder–Mead on $f$). If the local run finds a point
 $\mathbf{x}^*$ feasible in $\mathbf{X}_0$ with
@@ -117,7 +117,7 @@ in step 1 of subsequent boxes. See `upper-bound-heuristics.md`.
 **Step 7 — bisection.**
 If no earlier step has discarded or pinned the box, bisect the
 coordinate $i$ that maximises Ratz's criterion
-$\operatorname{diam}(G_i(\mathbf{X})) \cdot \operatorname{diam}(X_i)$
+$\mathrm{diam}(G_i(\mathbf{X})) \cdot \mathrm{diam}(X_i)$
 [10, 11], and push each half back on the queue. See
 `box-selection.md`.
 
@@ -205,7 +205,7 @@ Gauss–Seidel on the normal equations) differ [14].
   Newton step.
 
 - **Ill-conditioned Hessian preconditioner.** Step 5 fails as
-  `:singular` when $\operatorname{mid} H(\mathbf{X})$ is non-invertible.
+  `:singular` when $\mathrm{mid} H(\mathbf{X})$ is non-invertible.
   Standard remedy is an $\varepsilon$-inflation fallback (Rump 1983)
   [16] or a Hansen–Sengupta sweep in place of Krawczyk [5]. See
   `../interval-newton/existence-uniqueness.md`.

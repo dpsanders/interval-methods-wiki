@@ -73,9 +73,9 @@ $F^{\mathrm{cv}}, F^{\mathrm{cc}}$ and $u : \mathbf{X} \to [\underline{z},
 \overline{z}]$ has known envelopes $u^{\mathrm{cv}}, u^{\mathrm{cc}}$.
 Define the midpoint-saturated arguments
 
-$$\begin{aligned} z^{\min} &= \operatorname{med}\!\left(u^{\mathrm{cv}}(\mathbf{x}),\; u^{\mathrm{cc}}(\mathbf{x}),\; z^{\min,F}\right), \\ z^{\max} &= \operatorname{med}\!\left(u^{\mathrm{cv}}(\mathbf{x}),\; u^{\mathrm{cc}}(\mathbf{x}),\; z^{\max,F}\right), \end{aligned}$$
+$$\begin{aligned} z^{\min} &= \mathrm{med}\!\left(u^{\mathrm{cv}}(\mathbf{x}),\; u^{\mathrm{cc}}(\mathbf{x}),\; z^{\min,F}\right), \\ z^{\max} &= \mathrm{med}\!\left(u^{\mathrm{cv}}(\mathbf{x}),\; u^{\mathrm{cc}}(\mathbf{x}),\; z^{\max,F}\right), \end{aligned}$$
 
-where $\operatorname{med}$ is the median and $z^{\min,F}, z^{\max,F}$ are
+where $\mathrm{med}$ is the median and $z^{\min,F}, z^{\max,F}$ are
 the minimizers of $F^{\mathrm{cv}}, F^{\mathrm{cc}}$ on $[\underline{z},
 \overline{z}]$. Then
 
@@ -129,7 +129,7 @@ Bompadre and Mitsos [7] proved that McCormick relaxations have
 **second-order pointwise convergence**: the excess
 $f^{\mathrm{cc}}(\hat{\mathbf{x}}) - f^{\mathrm{cv}}(\hat{\mathbf{x}})$
 shrinks as $O(w(\mathbf{X})^2)$ where $w(\mathbf{X}) =
-\operatorname{diam}(\mathbf{X})$, provided the composition depth is
+\mathrm{diam}(\mathbf{X})$, provided the composition depth is
 bounded. This is the same order as mean-value and Taylor forms --- and it
 is what feeds into the Wechsung-Schaber-Barton result [8] that McCormick-
 based branch-and-bound does not suffer from the linear-order cluster
@@ -167,7 +167,7 @@ Book-keeping points:
   chosen cut at each node. Evaluating at two different reference points
   gives two valid linear underestimators at those points.
 - **Domain safety.** For $\log$, $\sqrt{\cdot}$, $1/x$, you must ensure
-  $\mathbf{X} \subset \operatorname{domain}(f)$. Generalized McCormick [2]
+  $\mathbf{X} \subset \mathrm{domain}(f)$. Generalized McCormick [2]
   uses inclusion monotonicity of the inner envelopes to tighten the
   argument box before the outer function is evaluated.
 - **Tightening from constraint propagation.** Any HC4 or box-consistency

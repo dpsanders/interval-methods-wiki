@@ -43,8 +43,8 @@ $\mathbf{f}$ in $\mathbf{X}$ is a fixed point of $g$, so $\mathbf{x}^*
 $$K(\mathbf{X}, \mathbf{c}, \mathbf{C}) = \mathbf{c} - \mathbf{C}\, \mathbf{f}(\mathbf{c}) + (I - \mathbf{C}\, \mathbf{F}'(\mathbf{X}))(\mathbf{X} - \mathbf{c}).$$
 
 Three design choices are free: the **center** $\mathbf{c}$, usually
-$\operatorname{mid}(\mathbf{X})$; the **preconditioner** $\mathbf{C}$,
-usually $\operatorname{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$ from a
+$\mathrm{mid}(\mathbf{X})$; the **preconditioner** $\mathbf{C}$,
+usually $\mathrm{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$ from a
 floating-point LU solve (the so-called *inverse-midpoint
 preconditioner*); and the **enclosure** $\mathbf{F}'(\mathbf{X})$ of
 the Jacobian --- natural extension, mean value, or slopes [5, 9].
@@ -57,7 +57,7 @@ replaces the interval-matrix inverse by the point-matrix $\mathbf{C}$
 and pays by keeping an explicit $(\mathbf{X} - \mathbf{c})$ fattening
 term. Geometrically:
 
-* With $\mathbf{C} = \operatorname{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$,
+* With $\mathbf{C} = \mathrm{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$,
   the midpoint $\mathbf{c} - \mathbf{C}\, \mathbf{f}(\mathbf{c})$ is
   *exactly* a floating-point Newton step --- Krawczyk's operator is
   "Newton step plus an interval error bar" [9].
@@ -66,7 +66,7 @@ term. Geometrically:
   the operator becomes exact; this is the source of quadratic
   convergence [5].
 * In $n = 1$, Krawczyk with $\mathbf{C} =
-  1/\operatorname{mid}(\mathbf{F}'(\mathbf{X}))$ is **not** the same
+  1/\mathrm{mid}(\mathbf{F}'(\mathbf{X}))$ is **not** the same
   interval as the Moore operator $c - f(c)/\mathbf{F}'(\mathbf{X})$;
   Moore's form is strictly tighter whenever $0 \notin
   \mathbf{F}'(\mathbf{X})$ [3, 5]. Krawczyk is favoured in
@@ -78,7 +78,7 @@ term. Geometrically:
 Thm 13.3 [9]). Let $\mathbf{C}$ be non-singular, $\mathbf{c} \in
 \mathbf{X}$, and suppose
 
-$$K(\mathbf{X}, \mathbf{c}, \mathbf{C}) \subset \operatorname{int}(\mathbf{X}).$$
+$$K(\mathbf{X}, \mathbf{c}, \mathbf{C}) \subset \mathrm{int}(\mathbf{X}).$$
 
 Then
 
@@ -91,15 +91,15 @@ Then
    [5, 9];
 3. the iteration $\mathbf{X}_{k+1} = \mathbf{X}_k \cap K(\mathbf{X}_k,
    \mathbf{c}_k, \mathbf{C}_k)$ with $\mathbf{c}_k =
-   \operatorname{mid}(\mathbf{X}_k)$ and $\mathbf{C}_k =
-   \operatorname{mid}(\mathbf{F}'(\mathbf{X}_k))^{-1}$ converges
+   \mathrm{mid}(\mathbf{X}_k)$ and $\mathbf{C}_k =
+   \mathrm{mid}(\mathbf{F}'(\mathbf{X}_k))^{-1}$ converges
    *quadratically* to that zero once $\mathbf{X}_k$ is small enough
    [5].
 
 The uniqueness statement is the heart of Rump's verification
 framework: computing $K(\mathbf{X}, \mathbf{c}, \mathbf{C})$ in
 outward-rounded floating-point intervals and checking $K \subset
-\operatorname{int}(\mathbf{X})$ is a rigorous, machine-checkable
+\mathrm{int}(\mathbf{X})$ is a rigorous, machine-checkable
 existence-and-uniqueness test [9]. See
 [existence-uniqueness.md](existence-uniqueness.md).
 
@@ -132,7 +132,7 @@ the comparison matrix [5].
 
 Let $N$ denote Moore's univariate operator and $K$ Krawczyk's. Then
 
-$$N(\mathbf{X}, c) \subseteq K(\mathbf{X}, c, 1/\operatorname{mid}(\mathbf{F}'(\mathbf{X}))) \qquad (n = 1,\ 0 \notin \mathbf{F}'(\mathbf{X})).$$
+$$N(\mathbf{X}, c) \subseteq K(\mathbf{X}, c, 1/\mathrm{mid}(\mathbf{F}'(\mathbf{X}))) \qquad (n = 1,\ 0 \notin \mathbf{F}'(\mathbf{X})).$$
 
 This strict containment is why Moore's form --- when it is computable
 --- is preferred in one dimension [3, 5]. In $n > 1$, Moore's form
@@ -154,10 +154,10 @@ Krawczyk--Neumaier or Rump slopes; see
 ### 6. Preconditioner choice
 
 The *inverse-midpoint* preconditioner $\mathbf{C} =
-\operatorname{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$ is the canonical
+\mathrm{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$ is the canonical
 choice and is asymptotically optimal when $\mathbf{F}'(\mathbf{X})$ is
 near-scalar (small radius) [5]. It fails when
-$\operatorname{mid}(\mathbf{F}'(\mathbf{X}))$ is (numerically)
+$\mathrm{mid}(\mathbf{F}'(\mathbf{X}))$ is (numerically)
 singular --- typical at turning points, bifurcations, or
 under-determined systems. In branch-and-bound, a near-singular
 midpoint Jacobian is a strong signal to **split** $\mathbf{X}$ [6, 8].
@@ -175,7 +175,7 @@ prefers Gauss--Seidel.
 
 * Krawczyk plays two roles: **contractor** ($\mathbf{X} \gets
   \mathbf{X} \cap K$) and **existence/uniqueness test** ($K \subset
-  \operatorname{int}(\mathbf{X})$ with the spectral condition) [8, 9].
+  \mathrm{int}(\mathbf{X})$ with the spectral condition) [8, 9].
 * Because Krawczyk does not produce an extended-division split, its
   output is always a single interval box. When the contraction stalls,
   branch-and-bound falls back to midpoint bisection, or switches to

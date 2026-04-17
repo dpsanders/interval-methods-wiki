@@ -36,7 +36,7 @@ Four families give order-2 pointwise excess:
 - **Centered form with interval Hessian.** $F(\mathbf{X}) = f(\mathbf{c}) +
   \nabla f(\mathbf{c}) \cdot (\mathbf{X} - \mathbf{c}) + \tfrac{1}{2}(\mathbf{X}
   - \mathbf{c})^T [H](\mathbf{X})(\mathbf{X} - \mathbf{c})$ with $\mathbf{c}
-  = \operatorname{mid}(\mathbf{X})$. Excess at the minimizer is $O(w^2)$
+  = \mathrm{mid}(\mathbf{X})$. Excess at the minimizer is $O(w^2)$
   because $\nabla f(\mathbf{x}^*) = \mathbf{0}$. Costs one Hessian
   evaluation per box [3, §15].
 - **Taylor models (order $\ge 2$).** Evaluate a polynomial model of degree
@@ -71,9 +71,9 @@ $\nabla f(\mathbf{x}^*) = \mathbf{0}$. Apply the Krawczyk operator [9, §1]
 
 $$K(\mathbf{X}, \mathbf{c}) = \mathbf{c} - Y \nabla f(\mathbf{c}) + (I - Y [\nabla^2 f](\mathbf{X}))(\mathbf{X} - \mathbf{c})$$
 
-with $\mathbf{c} = \operatorname{mid}(\mathbf{X})$ and $Y$ an approximate
+with $\mathbf{c} = \mathrm{mid}(\mathbf{X})$ and $Y$ an approximate
 inverse of $\nabla^2 f(\mathbf{c})$. If $K(\mathbf{X}, \mathbf{c}) \subset
-\operatorname{int}(\mathbf{X})$, the Moore-Krawczyk existence+uniqueness
+\mathrm{int}(\mathbf{X})$, the Moore-Krawczyk existence+uniqueness
 theorem guarantees exactly one solution of $\nabla f(\mathbf{x}) =
 \mathbf{0}$ in $\mathbf{X}$ and convergence of the Newton iteration from
 any starting point. Combined with a positive-definiteness check on

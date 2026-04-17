@@ -14,10 +14,10 @@ Best-lower-bound is optimal in the sense that it never pops a box
 whose $\underline{F} > \overline{f}$, but it needs a heap and has
 worst-case memory $O(\#\text{generated})$;
 largest-width is simpler and memory-lighter. For subdivision, Moore's
-default is "widest coordinate" ($\operatorname{argmax}_i
-\operatorname{diam}(X_i)$) [1]; Ratz (1992) [4] showed that splitting
-the coordinate maximising $\operatorname{diam}(G_i(\mathbf{X})) \cdot
-\operatorname{diam}(X_i)$ (the coordinate that contributes most to
+default is "widest coordinate" ($\mathrm{argmax}_i
+\mathrm{diam}(X_i)$) [1]; Ratz (1992) [4] showed that splitting
+the coordinate maximising $\mathrm{diam}(G_i(\mathbf{X})) \cdot
+\mathrm{diam}(X_i)$ (the coordinate that contributes most to
 the inclusion-form overestimation) is substantially better on smooth
 problems — this is "Rule C" or "Ratz's rule" and is now the default
 in most serious implementations [5]. Csendes–Pintér (1993) [6] and
@@ -41,7 +41,7 @@ Let $L$ be the list of live boxes.
   can spend all its time in one region while a better-lb box is
   ignored.
 
-- **Best lower bound (priority queue).** Pop $\operatorname{argmin}_{
+- **Best lower bound (priority queue).** Pop $\mathrm{argmin}_{
   \mathbf{X}} \inf F(\mathbf{X})$. This is Moore–Skelboe's
   definition [1]. Guarantees that any box popped passes the
   $\underline{F} \leq \overline{f}$ test at the time of popping
@@ -49,13 +49,13 @@ Let $L$ be the list of live boxes.
   expansion. Memory: heap of all live boxes.
 
 - **Largest width first.** Pop the box with maximum $\max_i
-  \operatorname{diam}(X_i)$. Heuristic; not rigorous in the same
+  \mathrm{diam}(X_i)$. Heuristic; not rigorous in the same
   sense but cheap. Performs poorly when an early bad $\overline{f}$
   keeps too many narrow boxes alive.
 
 - **Weighted / combined.** Csendes–Pintér (1993) [6] and
   Ratz–Csendes (1995) [5] consider mixtures, e.g. $\text{score} =
-  \inf F(\mathbf{X}) + \alpha \cdot (-\operatorname{diam}
+  \inf F(\mathbf{X}) + \alpha \cdot (-\mathrm{diam}
   \mathbf{X})$, which lets the tuner trade off lb-pruning and
   width-reduction.
 
@@ -70,7 +70,7 @@ to bisect.
 **Rule A (Moore, 1976)** — widest coordinate [1]:
 
 $$
-i^* = \operatorname{argmax}_i \operatorname{diam}(X_i).
+i^* = \mathrm{argmax}_i \mathrm{diam}(X_i).
 $$
 
 Simple. Misses the point on problems where the objective's
@@ -80,7 +80,7 @@ overestimation is dominated by one coordinate regardless of width.
 overestimation [8]:
 
 $$
-i^* = \operatorname{argmax}_i \operatorname{diam}(G_i(\mathbf{X})) \cdot \operatorname{diam}(X_i).
+i^* = \mathrm{argmax}_i \mathrm{diam}(G_i(\mathbf{X})) \cdot \mathrm{diam}(X_i).
 $$
 
 Uses the gradient's interval width as a proxy for how much
@@ -90,7 +90,7 @@ significantly.
 **Rule C (Ratz, 1992)** — "smear" rule [4]:
 
 $$
-i^* = \operatorname{argmax}_i \max(|\inf G_i(\mathbf{X})|, |\sup G_i(\mathbf{X})|) \cdot \operatorname{diam}(X_i).
+i^* = \mathrm{argmax}_i \max(|\inf G_i(\mathbf{X})|, |\sup G_i(\mathbf{X})|) \cdot \mathrm{diam}(X_i).
 $$
 
 Ratz showed this is optimal under a mean-value-form analysis: it
@@ -105,7 +105,7 @@ of just $\nabla f$ [2, 10].
 See `constrained.md`.
 
 **Rule E (Csendes, 2001)** — bisect the coordinate that maximises
-reduction of $\operatorname{diam}(F(\mathbf{X}))$ predicted from a
+reduction of $\mathrm{diam}(F(\mathbf{X}))$ predicted from a
 mean-value bound [7]. Requires two trial evaluations per coordinate;
 more expensive but sometimes beats Rule C on polynomials with severe
 dependency.
@@ -151,7 +151,7 @@ The user's `moore_skelboe_krawczyk` uses
 
 - selection: best lower bound (`DataStructures.BinaryHeap` keyed on
   $\underline{F}$);
-- subdivision: Rule A ($\operatorname{argmax}(\operatorname{diam}.(
+- subdivision: Rule A ($\mathrm{argmax}(\mathrm{diam}.(
   \mathbf{X}))$).
 
 Upgrading to Rule C would require the gradient enclosure
@@ -162,7 +162,7 @@ count on Rosenbrock and extended Rosenbrock.
 ### Sharp edges
 
 - **Ties in Rule C.** When two coordinates have equal smear, break
-  the tie by larger $\operatorname{diam}(X_i)$ (Ratz's convention
+  the tie by larger $\mathrm{diam}(X_i)$ (Ratz's convention
   [4]). Arbitrary but deterministic.
 
 - **Near-zero gradient.** Inside a verified unique-minimum box,

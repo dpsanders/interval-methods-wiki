@@ -3,7 +3,7 @@
 ## Informal overview
 
 An interval Newton operator is not just a contractor: the strict
-inclusion $N(\mathbf{X}) \subset \operatorname{int}(\mathbf{X})$ is, in
+inclusion $N(\mathbf{X}) \subset \mathrm{int}(\mathbf{X})$ is, in
 the hands of Brouwer's or the contraction mapping theorem, a
 **machine-checkable existence certificate** for a root of $\mathbf{f}$
 in $\mathbf{X}$ [1, 9]. With slightly more --- an $H$-matrix condition
@@ -38,7 +38,7 @@ Thm 13.3 [6]). Let $N(\mathbf{X}, \mathbf{c}) = \mathbf{c} -
 operator with real non-singular preconditioner $\mathbf{C}$ and
 $\mathbf{c} \in \mathbf{X}$. If
 
-$$N(\mathbf{X}, \mathbf{c}) \subset \operatorname{int}(\mathbf{X}),$$
+$$N(\mathbf{X}, \mathbf{c}) \subset \mathrm{int}(\mathbf{X}),$$
 
 then
 
@@ -203,7 +203,7 @@ GlobSol and COCONUT.
   certificate exists. One then moves to *parametric* interval Newton
   on a chart of the curve.
 * **Badly scaled problems.** $\mathbf{C} =
-  \operatorname{mid}(\mathbf{F}')^{-1}$ may be numerically garbage
+  \mathrm{mid}(\mathbf{F}')^{-1}$ may be numerically garbage
   when the midpoint Jacobian is ill-conditioned. Scaling of
   $\mathbf{x}$ and $\mathbf{f}$ before entering the operator is
   mandatory on real-world problems [9].

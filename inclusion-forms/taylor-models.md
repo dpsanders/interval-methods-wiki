@@ -10,7 +10,7 @@ $I$ is an interval containing the truncation and rounding error: for every
 $x \in \mathbf{x}$, $f(x) \in P(x - c) + I$ [1, 2]. The polynomial part
 absorbs the correlated information that plain interval arithmetic discards;
 only the remainder $I$ is swept under the rug. Convergence is order $k+1$ in
-$\operatorname{wid}(\mathbf{x})$, so a handful of polynomial terms can give
+$\mathrm{wid}(\mathbf{x})$, so a handful of polynomial terms can give
 orders of magnitude less overestimation than a mean-value form. The cost is
 arithmetic on multivariate polynomials — multiplication is $O(\binom{n+k}{k}^2)$
 in the number of coefficients — and the delicate bookkeeping of how much of
@@ -133,10 +133,10 @@ via dependency on $y$ terms). Better choices:
 
 **Theorem (Berz–Makino 1998 [1]).** A TM of order $k$ for a $C^{k+1}$
 function, with remainder computed via the Lagrange form and outward-rounded
-coefficients, has $q(T(\mathbf{x}) - I_{c+}, f(\mathbf{x})) = O(\operatorname{wid}(\mathbf{x})^{k+1})$,
+coefficients, has $q(T(\mathbf{x}) - I_{c+}, f(\mathbf{x})) = O(\mathrm{wid}(\mathbf{x})^{k+1})$,
 where $T(\mathbf{x}) - I_{c+}$ denotes the enclosure of the polynomial part
 plus remainder. The polynomial part alone converges to $f$ at order $k+1$;
-the remainder is $O(\operatorname{wid}(\mathbf{x})^{k+1})$ if computed
+the remainder is $O(\mathrm{wid}(\mathbf{x})^{k+1})$ if computed
 tightly.
 
 At *stationary points* of $f$, a TM of order $k$ still delivers order $k+1$
@@ -226,7 +226,7 @@ $f(x) = \sin(x)$ on $\mathbf{x} = [-0.1, 0.1]$, $c = 0$, order 3.
 ### Sharp edges
 
 - **Remainder bloat under composition.** Each elementary-function
-  composition adds $O(\operatorname{wid}(\mathbf{x})^{k+1})$ to $I$, with a
+  composition adds $O(\mathrm{wid}(\mathbf{x})^{k+1})$ to $I$, with a
   constant that can be large when the inner polynomial's range is close to
   a singularity ($\log$ near 0, $\tan$ near $\pi/2$). In long integrations,
   $I$ grows geometrically. Remedies: coordinate change (shrink-wrap),
@@ -254,7 +254,7 @@ $f(x) = \sin(x)$ on $\mathbf{x} = [-0.1, 0.1]$, $c = 0$, order 3.
   it wrong at the boundary.
 - **Not every arithmetic operation has an obvious TM rule.** $1/T$ with
   $T$'s polynomial reaching near zero on $\mathbf{x}$ is ill-conditioned;
-  standard practice is to require $|T(c)| > \operatorname{diameter}(T)$
+  standard practice is to require $|T(c)| > \mathrm{diameter}(T)$
   before attempting the reciprocal. Abort early otherwise.
 
 ## References

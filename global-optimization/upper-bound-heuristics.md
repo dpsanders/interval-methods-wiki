@@ -11,10 +11,10 @@ Getting $\overline{f}$ sharp is therefore the single biggest lever on
 runtime, and essentially every serious interval optimiser invests
 compute in it. The cheapest move is to evaluate $f$ at the midpoint
 of every processed box and take $\overline{f} \leftarrow
-\min(\overline{f}, \sup f(\operatorname{mid} \mathbf{X}))$. Stronger
+\min(\overline{f}, \sup f(\mathrm{mid} \mathbf{X}))$. Stronger
 moves are to run a point-based local descent (steepest descent + line
 search, BFGS, Nelder–Mead, CG) for a few iterations starting from
-$\operatorname{mid} \mathbf{X}$, accepting the result as a feasible
+$\mathrm{mid} \mathbf{X}$, accepting the result as a feasible
 candidate if the final objective improves on $\overline{f}$ [2, 3].
 Csendes' GLOBAL method [4] goes further — it runs a *complete* local
 search from every "promising" midpoint, filters by clustering, and
@@ -43,9 +43,9 @@ global minimiser [5].
 ### Tactic 1 — midpoint evaluation
 
 After every bisection and before (or after) pushing $\mathbf{X}$ on
-the queue, compute $\sup f(\operatorname{mid} \mathbf{X})$ and update
+the queue, compute $\sup f(\mathrm{mid} \mathbf{X})$ and update
 $\overline{f} \leftarrow \min(\overline{f}, \sup
-f(\operatorname{mid} \mathbf{X}))$. Cost: one interval evaluation of
+f(\mathrm{mid} \mathbf{X}))$. Cost: one interval evaluation of
 $f$ at a point. This must use outward-rounded arithmetic; using plain
 floating-point and rounding down would corrupt the invariant [5, 6].
 
@@ -55,7 +55,7 @@ Every implementation does this; it is the baseline.
 
 For boxes large enough to plausibly contain a minimum but small enough
 that a local optimiser can converge, launch a few steps of a
-floating-point local optimiser from $\operatorname{mid} \mathbf{X}$
+floating-point local optimiser from $\mathrm{mid} \mathbf{X}$
 [2, 3]:
 
 - **BFGS or limited-memory BFGS.** A handful of line-search steps
@@ -77,7 +77,7 @@ rounding and update $\overline{f} \leftarrow \min(\overline{f}, f_c)$.
 
 Hansen–Walster (2003, §12.5.2) [3] recommends running this heuristic
 on every box whose width exceeds a threshold (e.g. $0.01 \cdot
-\operatorname{diam}(\mathbf{X}_0)$), and not running it at all for
+\mathrm{diam}(\mathbf{X}_0)$), and not running it at all for
 very small boxes (where the midpoint is already a minimum to machine
 precision).
 
@@ -101,8 +101,8 @@ pipeline does [8].
 ### Tactic 4 — mid-box gradient step
 
 A middle ground between tactics 1 and 2: compute $\nabla
-f(\operatorname{mid} \mathbf{X})$ and take one step along $-\nabla
-f(\operatorname{mid} \mathbf{X})$ with a fixed fraction of the box
+f(\mathrm{mid} \mathbf{X})$ and take one step along $-\nabla
+f(\mathrm{mid} \mathbf{X})$ with a fixed fraction of the box
 diameter. Evaluate $f$ at the stepped point. Cheap; improves
 $\overline{f}$ often enough to beat pure midpoint sampling on
 problems with long valleys (Rosenbrock).
@@ -119,7 +119,7 @@ the branch-and-bound tree.
 
 Let $f^* = 0$ WLOG. A Moore–Skelboe with inclusion-form order $p$
 (so $F(\mathbf{X}) = f(\mathbf{X}) +
-O(\operatorname{diam}(\mathbf{X})^p)$) prunes every box of
+O(\mathrm{diam}(\mathbf{X})^p)$) prunes every box of
 width $w$ exceeding $(\overline{f} / C)^{1/p}$ for some constant $C$
 [1, 9]. If $\overline{f} = \varepsilon_{\text{ub}}$ (how sharp our
 upper bound is), only boxes with $w < (\varepsilon_{\text{ub}} /
@@ -174,7 +174,7 @@ algorithm is bisecting the widest box regardless [10]. See
 ### Sharp edges
 
 - **Local search in a non-feasible direction.** A BFGS step from
-  $\operatorname{mid} \mathbf{X}$ can leave $\mathbf{X}_0$
+  $\mathrm{mid} \mathbf{X}$ can leave $\mathbf{X}_0$
   (especially on bound-constrained problems). Project or clip before
   evaluating.
 
@@ -183,7 +183,7 @@ algorithm is bisecting the widest box regardless [10]. See
   itself requires $f$ smooth enough for its inclusion form;
   upper-bound heuristics on non-smooth $f$ should use direct search.
 
-- **Cost at small box widths.** At $\operatorname{diam}(\mathbf{X})
+- **Cost at small box widths.** At $\mathrm{diam}(\mathbf{X})
   < 10^{-4}$, the midpoint is already effectively the minimum to
   machine precision; further local search is wasted. Cap the
   local-descent tactic by box width.

@@ -94,12 +94,12 @@ The heart of shaving is a single **univariate interval Newton step** on
 $c^{(i)}_{\mathbf{X}}$. For an equation, the step is
 
 $$
-a' \;:=\; \operatorname{mid}(a) \;-\; \frac{[c](a)}{[c'](\mathbf{X}_i, i)},
+a' \;:=\; \mathrm{mid}(a) \;-\; \frac{[c](a)}{[c'](\mathbf{X}_i, i)},
 $$
 
 where [5]:
 
-- $\operatorname{mid}(a)$ is the midpoint (a thin interval at the centre of
+- $\mathrm{mid}(a)$ is the midpoint (a thin interval at the centre of
   the current interval for $a$);
 - $[c](a)$ is the natural extension of $c$ with $x_i = a$ and other variables
   at their full intervals;

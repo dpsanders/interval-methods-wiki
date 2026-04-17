@@ -49,7 +49,7 @@ with $b_0 = p(0)$ and $b_d = p(1)$ — so the bounds are *attained* at the
 endpoints. The spread $\max_i b_i - \min_i b_i$ converges to
 $\max_x p(x) - \min_x p(x)$ under subdivision: halving the box and
 recomputing the Bernstein coefficients gives an enclosure with excess
-$O(\operatorname{wid}^2)$, i.e. order 2 (Garloff 1986 [2]).
+$O(\mathrm{wid}^2)$, i.e. order 2 (Garloff 1986 [2]).
 
 ### Multivariate (tensorial) Bernstein
 
@@ -131,7 +131,7 @@ sweep reference is Garloff (1986, 1993) [2, 3] and Garloff–Smith (2001) [4].
 box $\mathbf{x}$, let $\mathbf{B}(\mathbf{x})$ denote the range-enclosing
 interval $[\min_\alpha b_\alpha, \max_\alpha b_\alpha]$. Then
 
-$$q(\mathbf{B}(\mathbf{x}), \operatorname{range}(p, \mathbf{x})) = O(\operatorname{wid}(\mathbf{x})^2).$$
+$$q(\mathbf{B}(\mathbf{x}), \mathrm{range}(p, \mathbf{x})) = O(\mathrm{wid}(\mathbf{x})^2).$$
 
 Order 2. Moreover:
 
@@ -196,7 +196,7 @@ On this half, true range is about $[-0.625, 1]$. Still loose on the min.
 
 Halve again to $[0.25, 0.5]$: width halved, excess quartered (order 2).
 The Bernstein bound asymptotes to the true range at rate
-$O(\operatorname{wid}^2)$.
+$O(\mathrm{wid}^2)$.
 
 ### Sharp edges
 

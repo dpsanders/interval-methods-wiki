@@ -34,7 +34,7 @@ $$\hat{x} = x_0 + \sum_{i \in S(\hat{x})} x_i \varepsilon_i, \qquad \varepsilon_
 
 The *range* of $\hat{x}$ is the interval
 
-$$\operatorname{range}(\hat{x}) = [x_0 - \operatorname{rad}(\hat{x}),\; x_0 + \operatorname{rad}(\hat{x})], \qquad \operatorname{rad}(\hat{x}) = \sum_i |x_i|.$$
+$$\mathrm{range}(\hat{x}) = [x_0 - \mathrm{rad}(\hat{x}),\; x_0 + \mathrm{rad}(\hat{x})], \qquad \mathrm{rad}(\hat{x}) = \sum_i |x_i|.$$
 
 Two affine forms are **correlated** if their support sets overlap; the
 shared symbols encode joint dependencies.
@@ -66,11 +66,11 @@ upper bound on its magnitude:
 
 $$\hat{x} \cdot \hat{y} = x_0 y_0 + \sum_i (x_0 y_i + y_0 x_i) \varepsilon_i + r_{\mathrm{nl}} \cdot \varepsilon_{k+1},$$
 
-$$r_{\mathrm{nl}} = \operatorname{rad}(\hat{x} - x_0) \cdot \operatorname{rad}(\hat{y} - y_0) + \text{correction}.$$
+$$r_{\mathrm{nl}} = \mathrm{rad}(\hat{x} - x_0) \cdot \mathrm{rad}(\hat{y} - y_0) + \text{correction}.$$
 
 Stolfi–de Figueiredo (2004) give an enclosure
 $r_{\mathrm{nl}} = (\sum_i |x_i|)(\sum_i |y_i|) - |\sum_i x_i y_i|$ for the
-product [2], which is strictly smaller than the $\operatorname{rad} \cdot \operatorname{rad}$
+product [2], which is strictly smaller than the $\mathrm{rad} \cdot \mathrm{rad}$
 upper bound and accounts for the "self-correlated" cross term
 $x_i y_i \varepsilon_i^2$. Implementations either use the simple bound or
 track an additional affine term $\sum x_i y_i \varepsilon_i^2$ with
@@ -78,10 +78,10 @@ $\varepsilon_i^2 \in [0, 1]$ (which is asymmetric — noise symbols should be
 centered — so the asymmetric part is subsumed into $x_0 y_0$'s constant).
 
 **Elementary functions $\varphi$.** For monotonic $\varphi$ on
-$\operatorname{range}(\hat{x})$:
+$\mathrm{range}(\hat{x})$:
 
 1. Pick a linearisation $\varphi(t) \approx \alpha t + \beta$ on
-   $\operatorname{range}(\hat{x}) = [a, b]$.
+   $\mathrm{range}(\hat{x}) = [a, b]$.
 2. Let $E = \max_{t \in [a, b]} |\varphi(t) - \alpha t - \beta|$ (the
    linearisation error).
 3. Return $\varphi(\hat{x}) = \alpha \hat{x} + \beta + E \cdot \varepsilon_{\mathrm{new}}$.
@@ -97,7 +97,7 @@ Two rules for $\alpha, \beta$:
   $\beta = (\varphi(a) + \varphi(b))/2 - \alpha(a + b)/2 + (\text{error sign}) \cdot E/2$ [2].
 - **Min-range**: choose $\alpha = \min_{[a,b]} \varphi'(t)$ (or max,
   depending on sign); this preserves
-  $\operatorname{range}(\text{min-range } \hat{x}) \supseteq \varphi(\operatorname{range}(\hat{x}))$
+  $\mathrm{range}(\text{min-range } \hat{x}) \supseteq \varphi(\mathrm{range}(\hat{x}))$
   tightly on the *ends* at the cost of a worse sup-norm. Used when
   monotonicity of the affine form's range in the underlying variable is
   important (e.g. for McCormick-style relaxations or for contractors).
@@ -112,8 +112,8 @@ $1/x$ [2].
 ### Division and reciprocal
 
 $1/\hat{x}$ is nonlinear; use the Chebyshev or min-range chord on $1/t$
-over $\operatorname{range}(\hat{x})$ (assuming
-$0 \notin \operatorname{range}(\hat{x})$). Division
+over $\mathrm{range}(\hat{x})$ (assuming
+$0 \notin \mathrm{range}(\hat{x})$). Division
 $\hat{x}/\hat{y} = \hat{x} \cdot (1/\hat{y})$ composes two new noise
 symbols (one from reciprocal, one from product).
 
@@ -139,10 +139,10 @@ discusses the Chebyshev/min-range tradeoff's interaction with condensation.
 
 Given an expression $f$ built from AA ops on a starting box $\mathbf{x}$,
 the affine form $\hat{f} = \hat{f}(\varepsilon)$ has a range
-$[f_0 - \operatorname{rad}, f_0 + \operatorname{rad}]$. The *inclusion* of
+$[f_0 - \mathrm{rad}, f_0 + \mathrm{rad}]$. The *inclusion* of
 $f(\mathbf{x})$ is
 
-$$f(\mathbf{x}) \subseteq \operatorname{range}(\hat{f}),$$
+$$f(\mathbf{x}) \subseteq \mathrm{range}(\hat{f}),$$
 
 because every $x \in \mathbf{x}$ corresponds to some choice of
 $\varepsilon_i$'s in $[-1, 1]$ on the initial variables, and the nonlinear
@@ -150,7 +150,7 @@ error symbols are over-approximated independently.
 
 AA is thus an *inclusion function* with order-2 convergence when only
 quadratic nonlinearities are present (the bilinear-error term shrinks like
-$\operatorname{wid}(\mathbf{x})^2$), degrading to order 1 for higher-degree
+$\mathrm{wid}(\mathbf{x})^2$), degrading to order 1 for higher-degree
 nonlinearities that require wider Chebyshev approximations. In practice AA
 sits between natural extension and mean-value in accuracy on individual
 operations, but is *much* tighter on correlated expressions like $x - x$,
@@ -225,7 +225,7 @@ correlated via $y = x + 2$.
   correlation* $\hat{y} = \hat{x} + 2 = 3.5 + 0.5 \varepsilon_1$.
 - Product: central $1.5 \cdot 3.5 = 5.25$; cross terms
   $1.5 \cdot 0.5 \varepsilon_1 + 3.5 \cdot 0.5 \varepsilon_1 = 2.5 \varepsilon_1$;
-  nonlinear error $\operatorname{rad} \cdot \operatorname{rad} = 0.5 \cdot 0.5 = 0.25$,
+  nonlinear error $\mathrm{rad} \cdot \mathrm{rad} = 0.5 \cdot 0.5 = 0.25$,
   so new symbol $\varepsilon_2$ with coefficient $0.25$.
 - Affine form: $5.25 + 2.5 \varepsilon_1 + 0.25 \varepsilon_2$. Range:
   $[5.25 - 2.75,\; 5.25 + 2.75] = [2.5, 8]$.
@@ -268,7 +268,7 @@ $f(x) = x - x$ on $\mathbf{x} = [1, 2]$:
   B&B with AA *rebuilds* the initial affine forms after each split.
 - **Interaction with rounding.** Affine arithmetic over floating-point
   requires every coefficient operation to be outward-rounded; a single
-  rounded-to-nearest sum in $\operatorname{rad}(\cdot)$ invalidates the
+  rounded-to-nearest sum in $\mathrm{rad}(\cdot)$ invalidates the
   enclosure. Gay–Rump (2002) give a careful rounding-aware AA [6].
 - **Comba–Stolfi original bilinear bound.** The original 1993 paper's
   nonlinear-error term is $(\sum_i |x_i|)(\sum_i |y_i|)$, loose; the 2004

@@ -67,7 +67,7 @@ F(\mathbf{X})$, hence $f^* \geq \inf F(\mathbf{X})$ for every live
 $\mathbf{X}$ at any point during the run. On termination either $L$
 is empty (every candidate pruned) or the leading box $\mathbf{X}$ has
 $\inf F(\mathbf{X}) \geq \overline{f} - \text{tol}$ and
-$\sup f(\operatorname{mid} \mathbf{X}) \leq \overline{f}$, so
+$\sup f(\mathrm{mid} \mathbf{X}) \leq \overline{f}$, so
 $f^* \in [\overline{f} - \text{tol}, \overline{f}]$. Any enclosure of
 $f^*$ returned is rigorous provided the inclusion $F$ and the midpoint
 evaluation are computed with outward-rounded interval arithmetic [9].
@@ -85,9 +85,9 @@ number of boxes generated.
 ### Subdivision direction
 
 Moore's original rule is "split the coordinate with largest
-$\operatorname{diam}(\mathbf{X}_i)$" [2]. Alternatives — most notably
+$\mathrm{diam}(\mathbf{X}_i)$" [2]. Alternatives — most notably
 Rule C of Ratz (1992) [12], which splits the coordinate maximising
-$\operatorname{diam}(G_i(\mathbf{X})) \cdot \operatorname{diam}(\mathbf{X}_i)$
+$\mathrm{diam}(G_i(\mathbf{X})) \cdot \mathrm{diam}(\mathbf{X}_i)$
 — are covered in [`box-selection.md`](box-selection.md).
 
 ### Inclusion function quality
@@ -95,7 +95,7 @@ $\operatorname{diam}(G_i(\mathbf{X})) \cdot \operatorname{diam}(\mathbf{X}_i)$
 Moore–Skelboe is a *framework*, not a specific algorithm. The inclusion
 function $F$ determines the convergence order:
 
-- Natural extension: linear (order 1) in $\operatorname{diam}(\mathbf{X})$
+- Natural extension: linear (order 1) in $\mathrm{diam}(\mathbf{X})$
   for most $f$, but dominated by dependency on expressions with
   repeated variables [9].
 - Mean-value form: quadratic (order 2) about the midpoint for $C^1$
@@ -109,7 +109,7 @@ See `../inclusion-forms/natural-extension.md` and
 
 Three rules are common [4]:
 
-1. Width tolerance: stop when $\operatorname{diam}(\mathbf{X}) <
+1. Width tolerance: stop when $\mathrm{diam}(\mathbf{X}) <
    \varepsilon_X$ for every live box.
 2. Function tolerance: stop when $\overline{f} - \min_{\mathbf{X} \in
    L} \underline{F}(\mathbf{X}) < \varepsilon_f$.
@@ -156,7 +156,7 @@ The accelerators layered on top are:
 - **Interval Newton / Krawczyk on $\nabla f = 0$** — to find and
   verify critical points [4, 5]; see `../interval-newton/krawczyk.md`.
 - **Upper-bound improvement** — a local optimiser started from
-  $\operatorname{mid} \mathbf{X}$ to sharpen $\overline{f}$; see
+  $\mathrm{mid} \mathbf{X}$ to sharpen $\overline{f}$; see
   `upper-bound-heuristics.md`.
 - **Constraint propagation** — narrowing $\mathbf{X}$ by evaluating
   first-order KKT or feasibility conditions [8]; see

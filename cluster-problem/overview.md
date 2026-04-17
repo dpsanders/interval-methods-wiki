@@ -13,7 +13,7 @@ Its size grows rapidly with dimension; on a 10-D quadratic the cluster can
 hold thousands of boxes at a width $w$ where you'd naively expect one [1, 2].
 
 The cause is not a bug in the bisection or selection strategies --- it is
-arithmetic. For a box $\mathbf{X}$ of width $w = \operatorname{diam}(\mathbf{X})$
+arithmetic. For a box $\mathbf{X}$ of width $w = \mathrm{diam}(\mathbf{X})$
 near a strict local minimum $\mathbf{x}^*$, an inclusion function $F$ of
 pointwise convergence order $\alpha$ has excess [1]
 

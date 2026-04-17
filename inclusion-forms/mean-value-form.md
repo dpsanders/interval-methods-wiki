@@ -37,9 +37,9 @@ interval (widened only by the rounding of the evaluation of $f$ at the point
 $c$).
 
 **Convergence order.** For $C^2$ functions,
-$q(\mathbf{F}_m(\mathbf{x}, c), f(\mathbf{x})) = O(\operatorname{wid}(\mathbf{x})^2)$
+$q(\mathbf{F}_m(\mathbf{x}, c), f(\mathbf{x})) = O(\mathrm{wid}(\mathbf{x})^2)$
 for any fixed-center rule $c = c(\mathbf{x})$ that is Lipschitz in the
-endpoints (e.g. $c = \operatorname{mid}(\mathbf{x})$). Krawczyk–Nickel (1982)
+endpoints (e.g. $c = \mathrm{mid}(\mathbf{x})$). Krawczyk–Nickel (1982)
 gave the first proof [2].
 
 ### Choice of center
@@ -72,7 +72,7 @@ component of the gradient; Baumann (1988) §3 [1]. In practice one uses the
 Baumann center component-wise if the gradient components are available
 separately.
 
-**Heuristic midpoint center $c = \operatorname{mid}(\mathbf{x})$.** The most
+**Heuristic midpoint center $c = \mathrm{mid}(\mathbf{x})$.** The most
 common choice by far. Still order-2, constant a small factor ($\leq 2$) worse
 than Baumann in the straddling case. Prefer midpoint when $f$ is a black box
 (no sign information on the derivative) and you cannot afford two
@@ -194,24 +194,24 @@ by the mean-value inequality.
 ### Sharp edges
 
 - **Degeneracy at stationary points.** If $\mathbf{F}'(\mathbf{x}) \ni 0$,
-  $\mathbf{F}_m(\mathbf{x}, c)$ has width $\geq \operatorname{wid}(\mathbf{x})$,
+  $\mathbf{F}_m(\mathbf{x}, c)$ has width $\geq \mathrm{wid}(\mathbf{x})$,
   which is first-order. Baumann and slopes mitigate but do not eliminate
-  this: slopes remove *one* power of $\operatorname{wid}$ relative to
+  this: slopes remove *one* power of $\mathrm{wid}$ relative to
   mean-value at stationary points (Neumaier 1990 §2.4.4 [4]).
 - **Evaluating $f(c)$ with interval rounding.** If
-  $c = \operatorname{mid}(\mathbf{x})$ is not representable, $f(c)$ becomes
+  $c = \mathrm{mid}(\mathbf{x})$ is not representable, $f(c)$ becomes
   an interval of width $O(\mathrm{ulp})$, which is a second-order *machine*
   error that can corrupt tight enclosures at high-precision. Use exact
   arithmetic on $c$ when building the representation (e.g. $c \in \mathbb{F}$
   forced).
 - **Intersection with natural extension.** The centered form sometimes gives
   a *larger* enclosure than natural extension for wide boxes (see $x^2 - x$
-  above at $\operatorname{wid} = 1$). Always take the intersection:
+  above at $\mathrm{wid} = 1$). Always take the intersection:
   $\mathbf{F}(\mathbf{x}) = \mathbf{F}_n(\mathbf{x}) \cap \mathbf{F}_m(\mathbf{x})$.
 - **Baumann vs midpoint cost.** Baumann needs *two* point evaluations of $f$
   (at $c_{\text{low}}$ and $c_{\text{high}}$), midpoint needs one. The
   gradient enclosure $\mathbf{F}'(\mathbf{x})$ is reused. In
-  branch-and-bound, Baumann pays off once $\operatorname{wid}(\mathbf{x})$
+  branch-and-bound, Baumann pays off once $\mathrm{wid}(\mathbf{x})$
   is below a regime-dependent threshold (empirically $\sim 1.0$ on
   well-scaled problems) [1].
 - **Directed centers for bounds.** To bound *just* the upper endpoint of

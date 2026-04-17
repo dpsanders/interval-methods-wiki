@@ -52,16 +52,16 @@ $$
 For the interval Hessian, PSD is *possible* only if for every $i$
 
 $$
-\sup H_{ii}(\mathbf{X}) \geq \sum_{j \neq i} \operatorname{mag}(H_{ij}(\mathbf{X})),
+\sup H_{ii}(\mathbf{X}) \geq \sum_{j \neq i} \mathrm{mag}(H_{ij}(\mathbf{X})),
 $$
 
-where $\operatorname{mag}(I) = \max(|\inf I|, |\sup I|)$. If the test
+where $\mathrm{mag}(I) = \max(|\inf I|, |\sup I|)$. If the test
 fails for some $i$, no $M \in H(\mathbf{X})$ is PSD; discard or split
 $\mathbf{X}$.
 
 **Level 3 — Rump's regularity / $L D L^\top$ with intervals** [4].
 
-Compute a floating-point $L D L^\top$ on $\operatorname{mid}
+Compute a floating-point $L D L^\top$ on $\mathrm{mid}
 H(\mathbf{X})$; then interval-evaluate $L D L^\top$ with interval
 arithmetic using the computed $L, D$ to obtain a rigorous enclosure
 of the eigenvalues. If all eigenvalues are provably $> 0$, $f$ has a
@@ -107,13 +107,13 @@ restricted to free coordinates [6].
 ### Mid-Hessian issues
 
 A recurring wart: Level 3 and Level 4 both rely on a numerically
-computed factorisation of $\operatorname{mid} H(\mathbf{X})$, but at
+computed factorisation of $\mathrm{mid} H(\mathbf{X})$, but at
 the *true* minimum the midpoint Hessian can be nearly singular
 (degenerate minima), and at saddle points it is indefinite. When
-$\operatorname{mid} H(\mathbf{X})$ has a condition number above a
+$\mathrm{mid} H(\mathbf{X})$ has a condition number above a
 threshold, GlobSol and Hansen–Walster fall back to the cheaper Level
 1 / 2 tests [2, 6]. An $\varepsilon$-inflation of $\mathbf{X}$ (Rump
-1983) [9] sometimes restores regularity of $\operatorname{mid} H$,
+1983) [9] sometimes restores regularity of $\mathrm{mid} H$,
 but not reliably.
 
 ### Interaction with interval Newton
@@ -135,7 +135,7 @@ uniqueness. The standard sequence [2, 6] is:
 
 In `moore_skelboe_krawczyk` (see
 `/Users/davidsanders/Dropbox/code/intervals/interval_optimization.jl`)
-the PSD test on $\operatorname{mid} H(\mathbf{X}_k)$ is *not
+the PSD test on $\mathrm{mid} H(\mathbf{X}_k)$ is *not
 rigorous*: it uses `isposdef(Symmetric(mid.(H)))`, which certifies
 positive-definiteness at the midpoint only. To obtain a rigorous
 verified-minimum classification, replace this line with a Level-3

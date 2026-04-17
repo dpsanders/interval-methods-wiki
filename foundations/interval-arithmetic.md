@@ -24,9 +24,9 @@ $\mathbf{X} = [\underline{X}, \overline{X}] \subset \mathbb{R}$ or
 $\mathbf{x} = [x_1, x_2, \ldots, x_n]$ for (closed, bounded) intervals and
 interval vectors ("boxes"). Define
 
-$$\operatorname{mid}(\mathbf{X}) = \tfrac{1}{2}(\underline{X} + \overline{X}), \qquad \operatorname{rad}(\mathbf{X}) = \tfrac{1}{2}(\overline{X} - \underline{X}), \qquad \operatorname{wid}(\mathbf{X}) = \overline{X} - \underline{X},$$
+$$\mathrm{mid}(\mathbf{X}) = \tfrac{1}{2}(\underline{X} + \overline{X}), \qquad \mathrm{rad}(\mathbf{X}) = \tfrac{1}{2}(\overline{X} - \underline{X}), \qquad \mathrm{wid}(\mathbf{X}) = \overline{X} - \underline{X},$$
 
-$$\operatorname{mig}(\mathbf{X}) = \min\{|x| : x \in \mathbf{X}\} \quad \text{(mignitude)}, \qquad \operatorname{mag}(\mathbf{X}) = \max\{|x| : x \in \mathbf{X}\} \quad \text{(magnitude)}.$$
+$$\mathrm{mig}(\mathbf{X}) = \min\{|x| : x \in \mathbf{X}\} \quad \text{(mignitude)}, \qquad \mathrm{mag}(\mathbf{X}) = \max\{|x| : x \in \mathbf{X}\} \quad \text{(magnitude)}.$$
 
 For a function $f : D \to \mathbb{R}$ with $\mathbf{X} \subseteq D$ we write
 $f(\mathbf{X}) = \{f(x) : x \in \mathbf{X}\}$ for the *range* (the united
@@ -83,10 +83,10 @@ prescribes:
   is a non-empty closed bounded subset of $\mathbb{R}$ augmented with the
   empty set $\emptyset$ and (depending on the flavour) unbounded intervals.
 - *Required operations*. Addition, subtraction, multiplication, division,
-  $\operatorname{sqrt}$, $\exp$, $\log$, trig, hyperbolic, $\operatorname{pow}$,
-  and set-theoretic $\cap$, $\operatorname{hull}$, plus numeric functions
-  $\inf$, $\sup$, $\operatorname{mid}$, $\operatorname{wid}$,
-  $\operatorname{rad}$, $\operatorname{mag}$, $\operatorname{mig}$.
+  $\mathrm{sqrt}$, $\exp$, $\log$, trig, hyperbolic, $\mathrm{pow}$,
+  and set-theoretic $\cap$, $\mathrm{hull}$, plus numeric functions
+  $\inf$, $\sup$, $\mathrm{mid}$, $\mathrm{wid}$,
+  $\mathrm{rad}$, $\mathrm{mag}$, $\mathrm{mig}$.
 - *Accuracy*. For the basic operations IEEE-1788 requires *tightest* outward
   rounding: the computed result must be the smallest representable interval
   containing the exact range. For libm functions it allows *accurate*
@@ -112,18 +112,18 @@ and is what JuliaIntervals, MPFI, and libieeep1788 roughly implement.
 ### $\varepsilon$-inflation
 
 Interval fixed-point proofs (Krawczyk, Newton, Hansen–Sengupta) require a box
-$\mathbf{X}$ with $\Phi(\mathbf{X}) \subseteq \operatorname{int}(\mathbf{X})$
+$\mathbf{X}$ with $\Phi(\mathbf{X}) \subseteq \mathrm{int}(\mathbf{X})$
 to certify existence. A Newton-like iteration converges onto a tight
 approximate root but not inside its own image. The standard remedy, due to
 Rump (1980) [6] and popularised in the S-files / INTLAB, is
 *$\varepsilon$-inflation*:
 
-$$\operatorname{inflate}(\mathbf{X}, \varepsilon, \eta) = [\underline{X} - \varepsilon \cdot \operatorname{wid}(\mathbf{X}) - \eta,\; \overline{X} + \varepsilon \cdot \operatorname{wid}(\mathbf{X}) + \eta]$$
+$$\mathrm{inflate}(\mathbf{X}, \varepsilon, \eta) = [\underline{X} - \varepsilon \cdot \mathrm{wid}(\mathbf{X}) - \eta,\; \overline{X} + \varepsilon \cdot \mathrm{wid}(\mathbf{X}) + \eta]$$
 
 with typical $\varepsilon \approx 0.1$ (10 %) and $\eta$ a small absolute pad
-(e.g. a few ulps) to handle degenerate $\operatorname{wid}(\mathbf{X}) = 0$.
+(e.g. a few ulps) to handle degenerate $\mathrm{wid}(\mathbf{X}) = 0$.
 After inflating, check
-$\Phi(\tilde{\mathbf{X}}) \subseteq \operatorname{int}(\tilde{\mathbf{X}})$;
+$\Phi(\tilde{\mathbf{X}}) \subseteq \mathrm{int}(\tilde{\mathbf{X}})$;
 if yes the fixed point is verified, if not one can either enlarge again (up to
 a cap) or give up. Caprani & Madsen (1980) are the earliest recorded use [7];
 Rump (1980) gave the modern definition and proved that, for a non-singular
@@ -159,7 +159,7 @@ function verify_fixed_point(Φ, X0):
   rounding-mode switch stalls the pipeline. Prefer error-free transformations
   (TwoSum, TwoProd) or `prevfloat`/`nextfloat` [5].
 - **Denormals and signed zero.** $[-0.0, +0.0]$ and $[+0.0, -0.0]$ are the same
-  set; normalise. $\operatorname{mid}$ of a degenerate interval must not
+  set; normalise. $\mathrm{mid}$ of a degenerate interval must not
   return a NaN.
 - **Unbounded intervals.** Whether to admit $[-\infty, x]$ affects every
   operation; 1788 admits them, INTLAB admits them, some libraries (notably

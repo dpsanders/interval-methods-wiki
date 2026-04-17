@@ -45,7 +45,7 @@ Assume:
 - $f : D \to \mathbb{R}$ is twice continuously differentiable on an open
   set $D \subseteq \mathbb{R}^n$, and $\mathbf{X}^0 \subset D$ is a closed
   initial box.
-- $\mathbf{x}^* \in \operatorname{int}(\mathbf{X}^0)$ is a strict local
+- $\mathbf{x}^* \in \mathrm{int}(\mathbf{X}^0)$ is a strict local
   minimum with $\nabla f(\mathbf{x}^*) = \mathbf{0}$ and
   $H := \nabla^2 f(\mathbf{x}^*) \succeq \mu I$ with $\mu > 0$.
 - $F : \mathbb{IX}^0 \to \mathbb{IR}$ is an inclusion function for $f$ on

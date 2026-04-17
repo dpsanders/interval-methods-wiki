@@ -22,7 +22,7 @@ roughly $3\times$ the scalar cost per op on a correctly rounded machine.
 
 Let $f : D \subseteq \mathbb{R}^n \to \mathbb{R}$ be given as an expression
 tree whose internal nodes are drawn from a set of *elementary* operations
-$\mathbf{E} = \{+, -, \cdot, /, \operatorname{pow}_{\text{int}}, \sqrt{\phantom{x}}, \exp, \log, \sin, \cos, \ldots\}$,
+$\mathbf{E} = \{+, -, \cdot, /, \mathrm{pow}_{\text{int}}, \sqrt{\phantom{x}}, \exp, \log, \sin, \cos, \ldots\}$,
 and whose leaves are either variables $x_i$ or constants. Let $\square$
 denote the interval version of each operation (e.g. $+_\square$ is interval
 addition). The **natural extension** $\mathbf{F}$ of $f$ is the map assigning
@@ -83,19 +83,19 @@ $$p(x) = c_0 + x(c_1 + x(c_2 + \cdots + x \cdot c_d))$$
 
 has $d$ variable occurrences; naive expansion
 $c_0 + c_1 x + c_2 x^2 + \cdots$ has $d(d+1)/2$ via repeated squaring.
-Horner's overestimation is $O(d \cdot \operatorname{wid}(\mathbf{x}))$;
-naive is $O(d^2 \cdot \operatorname{wid}(\mathbf{x}))$. For a generic
+Horner's overestimation is $O(d \cdot \mathrm{wid}(\mathbf{x}))$;
+naive is $O(d^2 \cdot \mathrm{wid}(\mathbf{x}))$. For a generic
 polynomial without special structure (no complete-square factorisation) this
 factor-of-$d$ is the best you can do without a smarter form (Bernstein,
 Taylor model).
 
 ### Convergence order
 
-Moore's theorem [1]: $q(\mathbf{F}(\mathbf{x}), f(\mathbf{x})) = O(\operatorname{wid}(\mathbf{x}))$
+Moore's theorem [1]: $q(\mathbf{F}(\mathbf{x}), f(\mathbf{x})) = O(\mathrm{wid}(\mathbf{x}))$
 for rational $f$. The constant depends on the number of occurrences and the
 magnitudes of the subexpressions. For an SUE the constant is 0. For
 $f(x) = x - x$, $\mathbf{F}(\mathbf{x}) = [-w, w]$ with
-$w = \operatorname{wid}(\mathbf{x})$, so constant 2 and exact order 1.
+$w = \mathrm{wid}(\mathbf{x})$, so constant 2 and exact order 1.
 
 ### Worked examples
 
@@ -139,9 +139,9 @@ expressions.
 ### Sharp edges
 
 - **Power operator.** $\mathbf{X}^2$ is *not* $\mathbf{X} \cdot \mathbf{X}$:
-  the former is $[\operatorname{mig}(\mathbf{X})^2, \operatorname{mag}(\mathbf{X})^2]$
-  if $0 \notin \mathbf{X}$, else $[0, \operatorname{mag}(\mathbf{X})^2]$; the
-  latter is $[-\operatorname{mag}(\mathbf{X})^2, \operatorname{mag}(\mathbf{X})^2]$
+  the former is $[\mathrm{mig}(\mathbf{X})^2, \mathrm{mag}(\mathbf{X})^2]$
+  if $0 \notin \mathbf{X}$, else $[0, \mathrm{mag}(\mathbf{X})^2]$; the
+  latter is $[-\mathrm{mag}(\mathbf{X})^2, \mathrm{mag}(\mathbf{X})^2]$
   for $0 \in \mathbf{X}$. Always provide a dedicated integer power.
 - **Division by a zero-containing interval.** Natural extension isn't defined;
   either return $[-\infty, \infty]$ with decoration $\texttt{trv}$, or split
@@ -154,7 +154,7 @@ expressions.
   $[-2w - 2\,\mathrm{ulp}, 2w + 2\,\mathrm{ulp}]$, not $0$. No order of
   evaluation saves you from dependency.
 - **Trig on wide intervals.** $\sin(\mathbf{x})$ with
-  $\operatorname{wid}(\mathbf{x}) > 2\pi$ is $[-1, 1]$, correct but
+  $\mathrm{wid}(\mathbf{x}) > 2\pi$ is $[-1, 1]$, correct but
   uninformative. Range width drops to $O(w)$ only once $w < \pi$. Many
   libraries special-case the case-split around multiples of $\pi/2$.
 

@@ -3,7 +3,7 @@
 ## Informal overview
 
 "Order $\alpha$" means the excess width of an inclusion enclosure over the
-true range shrinks like $\operatorname{wid}(\mathbf{x})^\alpha$ as the box
+true range shrinks like $\mathrm{wid}(\mathbf{x})^\alpha$ as the box
 shrinks. Order 1 (natural extension) is the default [1]; order 2 (mean-value,
 centered, slopes) is the standard improvement [5, 6, 7]; order $k+1$ is
 achievable with Taylor models of order $k$ [8]. This page specifies the
@@ -53,22 +53,22 @@ Following Neumaier (1990) §2.3 [3] and Moore–Kearfott–Cloud (2009) §6.2 [2
 $\alpha$ convergence** on a domain $D$ if there is a constant $c$ such that
 for every box $\mathbf{x} \subseteq D$,
 
-$$q(\mathbf{F}(\mathbf{x}), f(\mathbf{x})) \;\leq\; c \cdot \operatorname{wid}(\mathbf{x})^\alpha.$$
+$$q(\mathbf{F}(\mathbf{x}), f(\mathbf{x})) \;\leq\; c \cdot \mathrm{wid}(\mathbf{x})^\alpha.$$
 
-(Here $\operatorname{wid}$ of a box is the max side length; some authors use
+(Here $\mathrm{wid}$ of a box is the max side length; some authors use
 the sum.)
 
 **Theorem (Moore [1]).** For a rational $f$, the natural extension has order 1.
 
 **Theorem (Krawczyk–Nickel [5]).** For a $C^2$ function $f$, the mean-value
 form $\mathbf{F}_m(\mathbf{x}) = f(m) + \mathbf{F}'(\mathbf{x}) \cdot (\mathbf{x} - m)$
-with $m = \operatorname{mid}(\mathbf{x})$ has order 2.
+with $m = \mathrm{mid}(\mathbf{x})$ has order 2.
 
 **Theorem (Baumann [6]).** For the mean-value form, there is an *optimal
 center* $m^*(\mathbf{x}) \in \mathbf{x}$ giving the smallest upper (resp.
 lower) endpoint. Using $m^*$ preserves order 2 and achieves the smallest
 possible constant over all choices of center; in general
-$m^* \neq \operatorname{mid}(\mathbf{x})$. See mean-value-form page for the
+$m^* \neq \mathrm{mid}(\mathbf{x})$. See mean-value-form page for the
 formula.
 
 **Theorem (Krawczyk–Neumaier slopes [7]).** Slopes deliver order 2 with a
@@ -93,7 +93,7 @@ $f$ has a local extremum. Specifically, at a minimiser $x^*$,
 $$f(x) \approx f(x^*) + \tfrac{1}{2} (x - x^*)^\top H (x - x^*)$$
 
 and every inclusion form is forced to over-estimate the lower endpoint by
-$c \cdot \operatorname{wid}(\mathbf{x})^2$ for a geometry-dependent $c$. That
+$c \cdot \mathrm{wid}(\mathbf{x})^2$ for a geometry-dependent $c$. That
 $O(w^2)$ looks like order 2 on $f$ but is order 2 *everywhere including the
 minimum*, which means the *relative* accuracy at the minimum is bounded away
 from 0 no matter how small $\mathbf{x}$ is. This is the cluster-effect
@@ -125,7 +125,7 @@ Caveats:
   extremum. Both distort the measurement (the ideal $f$ is locally constant
   near an extremum so the inclusion looks artificially tight).
 - Pick the smallest box such that floating-point rounding error
-  ($\sim \mathrm{ulp} \cdot \operatorname{mag}(\mathbf{F}(\mathbf{x}))$) is
+  ($\sim \mathrm{ulp} \cdot \mathrm{mag}(\mathbf{F}(\mathbf{x}))$) is
   still below the overestimation you want to measure. Below that boundary
   rounding dominates and the empirical order saturates at 0.
 - Average over several subdivisions rather than nested halvings; nested
@@ -144,7 +144,7 @@ function q(A, B):
 ### Worked example
 
 Take $f(x) = x(1 - x)$ on $\mathbf{x} = [0.4, 0.6]$ (so
-$\operatorname{mid} = 0.5$, $\operatorname{wid} = 0.2$). The true range is
+$\mathrm{mid} = 0.5$, $\mathrm{wid} = 0.2$). The true range is
 $f(\mathbf{x}) = [f(0.4), f(0.5)] = [0.24, 0.25]$.
 
 - **Natural extension:** $\mathbf{X}(1 - \mathbf{X}) = [0.4, 0.6] \cdot [0.4, 0.6] = [0.16, 0.36]$.
@@ -159,10 +159,10 @@ $f(\mathbf{x}) = [f(0.4), f(0.5)] = [0.24, 0.25]$.
   $\mathbf{S}(\mathbf{x}, 0.5) = [-0.1, 0.1]$; same as derivative for this
   quadratic. In general slope $\subseteq$ derivative strictly.
 
-Halve to $\mathbf{x} = [0.45, 0.55]$ ($\operatorname{wid} = 0.1$):
+Halve to $\mathbf{x} = [0.45, 0.55]$ ($\mathrm{wid} = 0.1$):
 
 - Natural: $[0.2025, 0.3025]$, excess $0.055$. Ratio with
-  $\operatorname{wid}$: $0.55$ — suggests order 1 (check with another halving).
+  $\mathrm{wid}$: $0.55$ — suggests order 1 (check with another halving).
 - Mean-value: $0.25 + [-0.1, 0.1] \cdot [-0.05, 0.05] = [0.245, 0.255]$,
   excess $0.005$. Ratio $0.05$ — order 2.
 
@@ -176,8 +176,8 @@ Halve to $\mathbf{x} = [0.45, 0.55]$ ($\operatorname{wid} = 0.1$):
   the number of variables; Bernstein of total degree $d$ costs the same.
   Order 2 forms are the sweet spot for most solvers.
 - **Overestimation can be *non-monotone* in subdivision depth** for certain
-  forms that depend on the center (mean-value with $\operatorname{mid}$):
-  splitting at $\operatorname{mid}$ sometimes *increases* total overestimation
+  forms that depend on the center (mean-value with $\mathrm{mid}$):
+  splitting at $\mathrm{mid}$ sometimes *increases* total overestimation
   before it decreases. Baumann-optimal does not have this pathology [6].
 
 ## References

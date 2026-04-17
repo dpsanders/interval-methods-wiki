@@ -4,7 +4,7 @@
 
 This is Hansen--Sengupta with one dial turned all the way up: instead
 of using a single, global preconditioner $\mathbf{C} =
-\operatorname{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$, use **a different
+\mathrm{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$, use **a different
 preconditioner for each row** of the interval linear system, and pick
 each row's preconditioner to minimise the width of the resulting
 component update. Kearfott (1990) [1] observed that when
@@ -89,14 +89,14 @@ Kearfott, Hu, and Novoa (1991) [2] document a family:
 
 | preconditioner | what it minimises | per-row cost |
 |---|---|---|
-| inverse-midpoint | nothing; $\mathbf{y}_i^\top = \mathbf{e}_i^\top \operatorname{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$ | one fp LU total |
+| inverse-midpoint | nothing; $\mathbf{y}_i^\top = \mathbf{e}_i^\top \mathrm{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$ | one fp LU total |
 | C (pivotal) | width of $\mathbf{A}_{i,k}$ | $O(n^2)$ LP |
 | S | width of $\mathbf{A}_{i,k}$, with sign constraints | $O(n^2)$ LP |
 | width-optimal | width of $\mathbf{V}_k^{\mathrm{new}}$ | $O(n^3)$ LP |
 | linear-programming-based (LP) | width of the hull after one sweep | $O(n^3)$ LP |
 
 A rule of thumb inside GlobSol [3]: use inverse-midpoint on thin boxes
-(say $\operatorname{rad}(\mathbf{X}) < 10^{-2}$), switch to
+(say $\mathrm{rad}(\mathbf{X}) < 10^{-2}$), switch to
 width-optimal on wide boxes where the inverse-midpoint sweep fails to
 contract by at least a factor $0.75$.
 
@@ -108,14 +108,14 @@ that $\mathbf{A}_{i,k}$ is well away from zero. Kearfott's pivoting
 rule [1]:
 
 1. For each unassigned coordinate $k$, compute a **"mignitude score"**
-   $\operatorname{mig}(\mathbf{A}_{i,k}) = \min\{|a| : a \in
+   $\mathrm{mig}(\mathbf{A}_{i,k}) = \min\{|a| : a \in
    \mathbf{A}_{i,k}\}$ for each remaining $i$.
 2. Pair $k$ with the $i$ that maximises the score, remove both from
    the pools, repeat.
 
 Equivalently, find a maximum-weight matching in the bipartite graph of
 (equation, coordinate) with edge weights
-$\operatorname{mig}(\mathbf{A}_{i,k})$. For $H$-matrix
+$\mathrm{mig}(\mathbf{A}_{i,k})$. For $H$-matrix
 $\mathbf{F}'(\mathbf{X})$ the identity pairing is optimal, which is
 why the default is to enumerate $i = k$ [3]. Pivoting matters on
 near-singular-midpoint boxes --- precisely the ones where
@@ -134,12 +134,12 @@ smaller of the two components for the rest of the sweep.
 
 Let $W(T)$ denote some scalar width measure of operator $T$'s output.
 
-* On **thin** boxes ($\operatorname{rad}(\mathbf{X})$ small,
+* On **thin** boxes ($\mathrm{rad}(\mathbf{X})$ small,
   $\mathbf{F}'(\mathbf{X})$ nearly a point matrix): all three
   operators --- Krawczyk with inverse-midpoint, Hansen--Sengupta with
   inverse-midpoint, preconditioned Gauss--Seidel with width-optimal
   --- agree to leading order, and $W(K) = W(H) = W(GS) +
-  O(\operatorname{rad}(\mathbf{X})^2)$ [6]. Use Krawczyk: it is the
+  O(\mathrm{rad}(\mathbf{X})^2)$ [6]. Use Krawczyk: it is the
   cheapest.
 * On **medium** boxes: Hansen--Sengupta strictly dominates Krawczyk
   (see [hansen-sengupta.md](hansen-sengupta.md) §2). GS with
@@ -149,11 +149,11 @@ Let $W(T)$ denote some scalar width measure of operator $T$'s output.
   contract where inverse-midpoint-based Hansen--Sengupta cannot,
   because width-optimal preconditioners can deliver $0 \notin
   \mathbf{A}_{i,k}(\mathbf{y})$ even when $0 \in
-  (\operatorname{mid}(\mathbf{F}'(\mathbf{X}))^{-1}\,
+  (\mathrm{mid}(\mathbf{F}'(\mathbf{X}))^{-1}\,
   \mathbf{F}'(\mathbf{X}))_{i,k}$. This is the regime Kearfott 1990
   [1] was built for.
 * On **wide** boxes with near-singular
-  $\operatorname{mid}(\mathbf{F}'(\mathbf{X}))$: all operators fail;
+  $\mathrm{mid}(\mathbf{F}'(\mathbf{X}))$: all operators fail;
   split [3].
 
 ### 6. Pseudocode
@@ -220,7 +220,7 @@ end
 Two things worth noting:
 
 * **Certification inside the loop.** Once $N(\mathbf{X}) \subset
-  \operatorname{int}(\mathbf{X})$ is detected (with appropriate
+  \mathrm{int}(\mathbf{X})$ is detected (with appropriate
   $H$-matrix condition), the box can be moved off the stack and
   refined *outside* the branch-and-bound driver using ordinary Rump
   $\varepsilon$-inflation + interval Newton --- this is much faster

@@ -122,7 +122,7 @@ K(\mathbf{Y}) = \mathbf{c} - C \, \mathbf{F}_{\mathrm{FJ}}(\mathbf{c}) + (I - C 
 $$
 
 where $\mathbf{J}_{\mathrm{FJ}}(\mathbf{Y})$ is the Fritz John
-Jacobian enclosure and $C$ the inverse of $\operatorname{mid}
+Jacobian enclosure and $C$ the inverse of $\mathrm{mid}
 \mathbf{J}_{\mathrm{FJ}}(\mathbf{Y})$. Outcomes and actions are the
 same as in the unconstrained case (see `hansen.md` step 5 and
 `../interval-newton/hansen-sengupta.md`), with the addition that a
@@ -143,7 +143,7 @@ boundary of $\mathbf{X}_0$, GlobSol splits $\mathbf{X}$ along $g_i$
   -\varepsilon\}$ — now strictly inactive for $g_i$.
 
 The thickness $\varepsilon$ is chosen as a small fraction of
-$\operatorname{diam}(\mathbf{X})$ (typical $10^{-6}$). The peeled
+$\mathrm{diam}(\mathbf{X})$ (typical $10^{-6}$). The peeled
 slab is pushed onto an *$\varepsilon$-box list* and processed
 recursively at the new active-set state. See `kearfott-globsol.md`.
 
@@ -167,7 +167,7 @@ Lagrangian scaling), and is worth doing for large $m$.
 
 The local descent step (see `upper-bound-heuristics.md`) must produce
 *feasible* candidates. Standard practice: run SQP (Byrd–Omojokun,
-CFSQP) from $\operatorname{mid} \mathbf{X}$, projecting onto
+CFSQP) from $\mathrm{mid} \mathbf{X}$, projecting onto
 $\mathbf{X}_0$, and accept the result only if constraint residuals
 satisfy $\sup g_i(\mathbf{x}^*) \leq 0$ and $|h_j(\mathbf{x}^*)| \leq
 \text{tol}$ with outward-rounded arithmetic [10]. Infeasible points
@@ -254,7 +254,7 @@ unconstrained path. A constrained port would need:
 - **Constraint redundancy.** Two redundant constraints create a
   linearly dependent Jacobian at every point; the multiplier box
   contains a line of degenerate FJ points. Detection: check if
-  $\operatorname{rank}(\operatorname{mid}
+  $\mathrm{rank}(\mathrm{mid}
   \mathbf{J}_{\mathrm{FJ}}(\mathbf{Y})) < \text{full}$ and, if so,
   symbolically merge constraints before continuing [13].
 

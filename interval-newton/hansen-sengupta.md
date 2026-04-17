@@ -81,7 +81,7 @@ convergence under the same assumptions as Krawczyk (Hansen & Sengupta
 ### 3. Existence and uniqueness
 
 The same Brouwer/contraction argument applies: if $H(\mathbf{X},
-\mathbf{c}, \mathbf{C}) \subset \operatorname{int}(\mathbf{X})$ and
+\mathbf{c}, \mathbf{C}) \subset \mathrm{int}(\mathbf{X})$ and
 the preconditioned interval matrix $\mathbf{M} = \mathbf{C}\,
 \mathbf{F}'(\mathbf{X})$ is an $H$-matrix (equivalently, its
 comparison matrix is an $M$-matrix, equivalently strictly diagonally
@@ -108,7 +108,7 @@ existence test, and split-point chooser.
 ### 5. Preconditioner choice
 
 * **Inverse midpoint.** $\mathbf{C} =
-  \operatorname{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$. Standard, free
+  \mathrm{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$. Standard, free
   from a floating-point LU, produces $\mathbf{M}$ close to the identity
   on small boxes, $\mathbf{M}_{ii} \approx 1$. This makes the
   $H$-matrix test automatically satisfied near a simple root [3].
@@ -120,7 +120,7 @@ existence test, and split-point chooser.
   to the Hansen--Sengupta operator.
 * **Pivoting.** Hansen--Sengupta is not invariant under row/column
   swaps. On widened boxes, pivoting for **maximum $|\mathbf{M}_{ii}| -
-  \operatorname{rad}(\mathbf{M}_{ii})|$** (minimum likelihood of
+  \mathrm{rad}(\mathbf{M}_{ii})|$** (minimum likelihood of
   containing zero) dominates the usual Gaussian-elimination pivot
   rules [4].
 

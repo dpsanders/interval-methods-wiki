@@ -35,7 +35,7 @@ operators live on their own pages.
 
 Let $f : \mathbb{R} \to \mathbb{R}$ be $C^1$, $\mathbf{X} =
 [\underline{x}, \overline{x}]$ an interval, and $c \in \mathbf{X}$
-(usually the midpoint $\operatorname{mid}(\mathbf{X})$). Let
+(usually the midpoint $\mathrm{mid}(\mathbf{X})$). Let
 $\mathbf{F}'$ be an inclusion function for $f'$, so that
 $\mathbf{F}'(\mathbf{X}) \supseteq \{ f'(x) : x \in \mathbf{X} \}$.
 The **Moore--Newton operator** [1] is
@@ -55,20 +55,20 @@ half-lines), a half-line, or $\emptyset$.
 * **Non-existence certificate.** If $\mathbf{X} \cap N(\mathbf{X}, c)
   = \emptyset$ then $f$ has no root in $\mathbf{X}$ [7].
 * **Existence + uniqueness certificate.** If $N(\mathbf{X}, c)
-  \subset \operatorname{int}(\mathbf{X})$ (strict interior inclusion)
+  \subset \mathrm{int}(\mathbf{X})$ (strict interior inclusion)
   and $0 \notin \mathbf{F}'(\mathbf{X})$, then $f$ has *exactly one*
   root in $\mathbf{X}$, and hence in $N(\mathbf{X}, c)$ [2, 7]. This
   is Moore's test; see [existence-uniqueness](existence-uniqueness.md).
 
 **Quadratic convergence (univariate, thin-data case).** If the
 inclusion $\mathbf{F}'$ has isotonicity and excess
-$\operatorname{rad}(\mathbf{F}'(\mathbf{X})) =
-O(\operatorname{rad}(\mathbf{X}))$, and if $0 \notin
+$\mathrm{rad}(\mathbf{F}'(\mathbf{X})) =
+O(\mathrm{rad}(\mathbf{X}))$, and if $0 \notin
 \mathbf{F}'(\mathbf{X})$, then the sequence $\mathbf{X}_{k+1} =
 \mathbf{X}_k \cap N(\mathbf{X}_k, c_k)$ with $c_k =
-\operatorname{mid}(\mathbf{X}_k)$ satisfies
-$\operatorname{rad}(\mathbf{X}_{k+1}) =
-O(\operatorname{rad}(\mathbf{X}_k)^2)$ once $\mathbf{X}_k$ is small
+\mathrm{mid}(\mathbf{X}_k)$ satisfies
+$\mathrm{rad}(\mathbf{X}_{k+1}) =
+O(\mathrm{rad}(\mathbf{X}_k)^2)$ once $\mathbf{X}_k$ is small
 enough (Neumaier 1990, Thm 5.1.7) [7]. This is the direct interval
 analogue of the classical Newton quadratic convergence, and it
 requires the midpoint evaluation $f(c_k)$ to be done in interval
@@ -101,7 +101,7 @@ almost never used directly. The practical operators replace the
 explicit inversion with
 
 * a **constant numerical preconditioner** $\mathbf{C} \approx
-  \operatorname{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$ (Krawczyk:
+  \mathrm{mid}(\mathbf{F}'(\mathbf{X}))^{-1}$ (Krawczyk:
   $\mathbf{C}\, \mathbf{f}(\mathbf{c}) - (I - \mathbf{C}\,
   \mathbf{F}'(\mathbf{X}))(\mathbf{X} - \mathbf{c})$) [4, 9],
 * **interval Gauss elimination** inside an interval Gauss--Seidel sweep
@@ -165,8 +165,8 @@ end
 The branch-and-bound driver loops `InnewtonStep` until either the
 status is `UNIQUE` (certified), the radius is below tolerance, or the
 operator fails to contract ("stall",
-$\operatorname{rad}(\mathbf{X}_{\mathrm{new}}) \geq \alpha \cdot
-\operatorname{rad}(\mathbf{X})$ with $\alpha$ typically around $0.75$),
+$\mathrm{rad}(\mathbf{X}_{\mathrm{new}}) \geq \alpha \cdot
+\mathrm{rad}(\mathbf{X})$ with $\alpha$ typically around $0.75$),
 at which point one bisects $\mathbf{X}$ [8].
 
 ### 5. Thin intervals, zero-width data, and why naive Newton stalls
@@ -203,7 +203,7 @@ branch-and-bound setting; it is a **contractor-with-certificate** [8]:
 
 * **Filter.** It removes parts of $\mathbf{X}$ that provably contain
   no root.
-* **Certify.** $N(\mathbf{X}, c) \subset \operatorname{int}(\mathbf{X})$
+* **Certify.** $N(\mathbf{X}, c) \subset \mathrm{int}(\mathbf{X})$
   certifies a unique root and can trigger a switch to a fast inner
   iteration (Rump-style $\varepsilon$-inflation + interval Newton, see
   [existence-uniqueness](existence-uniqueness.md)) [9].

@@ -10,7 +10,7 @@ isotonicity** ($\mathbf{x} \subseteq \mathbf{y} \Rightarrow \mathbf{F}(\mathbf{x
 and the **dependency problem** (the same variable evaluated symbolically
 versus via independent intervals yields different widths). The familiar
 failure mode is $x - x = 0$ versus $\mathbf{X} - \mathbf{X} = [-w, w]$ where
-$w = \operatorname{wid}(\mathbf{X})$: interval arithmetic has no algebraic
+$w = \mathrm{wid}(\mathbf{X})$: interval arithmetic has no algebraic
 identities past $\mathbf{X} + (-\mathbf{X}) \supseteq 0$ [1, 3].
 Decorations (IEEE-1788) are the bookkeeping device that tracks whether an
 evaluation was everywhere defined, continuous, or bounded — without them a
@@ -38,7 +38,7 @@ to be computed to tightest rounding; for rationals it is automatic. The
 Moore–Strother theorem (Moore 1966 [1]; Neumaier 1990 §2.1 [4]) states that
 for a rational $f$, if $\mathbf{F}$ is the natural extension,
 
-$$q(\mathbf{F}(\mathbf{x}), f(\mathbf{x})) = O(\operatorname{wid}(\mathbf{x}))$$
+$$q(\mathbf{F}(\mathbf{x}), f(\mathbf{x})) = O(\mathrm{wid}(\mathbf{x}))$$
 
 where $q$ is the Hausdorff distance. This is the baseline *first-order*
 convergence; mean-value and slope forms deliver second order.
@@ -81,7 +81,7 @@ with semantics (relative to the evaluation of $f$ on the input box):
 - $\texttt{dac}$ (**defined & continuous**): $f$ is defined and continuous on
   the whole input box; result may be unbounded.
 - $\texttt{def}$ (**defined**): $f$ is defined everywhere on the input box
-  (may be discontinuous, e.g. $\operatorname{sign}$).
+  (may be discontinuous, e.g. $\mathrm{sign}$).
 - $\texttt{trv}$ (**trivial**): no guarantee; the enclosure is valid but
   nothing is known about definedness.
 - $\texttt{ill}$ (**ill-formed**): a prior input was NaI (not-an-interval)
@@ -113,7 +113,7 @@ The *range* $f(\mathbf{x})$ is always inclusion isotonic in $\mathbf{x}$. An
 inclusion function may fail to be inclusion isotonic if it is assembled
 incorrectly, most commonly by using a mean-value expansion whose center
 depends discontinuously on the box. Baumann's optimal center (see mean-value
-form page) is inclusion isotonic; $\operatorname{mid}(\mathbf{x})$ is not
+form page) is inclusion isotonic; $\mathrm{mid}(\mathbf{x})$ is not
 *strictly* isotonic for multi-variate expansions with non-convex derivative
 enclosures but the resulting form still is, because isotonicity is a property
 of the *output* not the center.
@@ -130,12 +130,12 @@ composed operator inherits it.
 
 Let $\mathbf{X}_0$ be an initial box, and let $\mathbf{X}_k$ be the
 subdivision of $\mathbf{X}_0$ into $2^{kn}$ boxes of width
-$\operatorname{wid}(\mathbf{X}_0)/2^k$. Let
+$\mathrm{wid}(\mathbf{X}_0)/2^k$. Let
 
 $$E_k = \max_j q(\mathbf{F}(\mathbf{x}_{k,j}), f(\mathbf{x}_{k,j}))$$
 
 be the worst overestimation. An inclusion function has **order $\alpha$
-convergence** if $E_k = O(\operatorname{wid}(\mathbf{x})^\alpha)$. Standard
+convergence** if $E_k = O(\mathrm{wid}(\mathbf{x})^\alpha)$. Standard
 results (Neumaier 1990 §2 [4]; Alefeld–Herzberger 1983 §5 [3]):
 
 | form                            | order                       |

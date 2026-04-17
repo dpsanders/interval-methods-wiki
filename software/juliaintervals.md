@@ -133,10 +133,10 @@ B&B:
   $(\mathrm{lb}, \mathbf{X})$ pairs, ordered by lower bound on $f$.
 - Loop: pop the smallest-$\mathrm{lb}$ box; if
   $\mathrm{lb} > f_{\mathrm{ub}}$, discard; if
-  $\operatorname{wid}(\mathbf{X}) < \mathrm{tol}$, collect it as a
+  $\mathrm{wid}(\mathbf{X}) < \mathrm{tol}$, collect it as a
   minimiser candidate; otherwise bisect the widest coordinate and push
   children.
-- $f_{\mathrm{ub}}$ is tightened by evaluating $\sup f(\operatorname{mid}(\mathbf{X}))$
+- $f_{\mathrm{ub}}$ is tightened by evaluating $\sup f(\mathrm{mid}(\mathbf{X}))$
   on every visited box — no separate local search, no KKT verification.
 
 IntervalOptimisation.jl's public API is small and its internals are

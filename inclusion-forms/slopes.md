@@ -139,8 +139,8 @@ remainder-in-the-quadratic-term bookkeeping. See Rump (1996) §6 [2] and
 Schichl–Neumaier (2005) [6].
 
 Convergence: at a regular point,
-$q(\mathbf{F}_{s2}(\mathbf{x}, c), f(\mathbf{x})) = O(\operatorname{wid}(\mathbf{x})^3)$
-— order 3. At a stationary point, $O(\operatorname{wid}(\mathbf{x})^2)$
+$q(\mathbf{F}_{s2}(\mathbf{x}, c), f(\mathbf{x})) = O(\mathrm{wid}(\mathbf{x})^3)$
+— order 3. At a stationary point, $O(\mathrm{wid}(\mathbf{x})^2)$
 with a *better* constant than first-order slopes. See the convergence-orders
 page.
 
@@ -196,7 +196,7 @@ constant.
   propagation rules above assume `c_val` is thin or nearly so.
 - **Two-sided optimal centers.** Like Baumann for mean-value, there is an
   analogous optimal $c$ for slope forms; it is rarely computed, and the
-  usual $c = \operatorname{mid}(\mathbf{x})$ is already near-optimal.
+  usual $c = \mathrm{mid}(\mathbf{x})$ is already near-optimal.
 - **Division slope.** $(\mathbf{F}, \mathbf{S}) / (\mathbf{G}, \mathbf{T})$
   requires $0 \notin \mathbf{G}_c$; if $\mathbf{G}_c$ is thin and the
   division is valid at $c$ but $\mathbf{G} \ni 0$, the result is still

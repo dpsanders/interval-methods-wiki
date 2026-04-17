@@ -12,7 +12,7 @@ implicit "new symbol" introduced each time a nonlinear operation
 (multiplication, $\sqrt{\cdot}$, $\log$, ...) is performed. Affine
 arithmetic (Stolfi-de Figueiredo [1]) was invented to reduce the
 dependency problem of interval arithmetic --- shared noise symbols cancel
-across operations, so $x - x$ is exactly zero instead of $2\operatorname{rad}(x)$.
+across operations, so $x - x$ is exactly zero instead of $2\mathrm{rad}(x)$.
 
 For relaxations the key observation is: **an affine form is already an
 explicit linear function of $(\varepsilon_1, \ldots, \varepsilon_K)$**. So
@@ -105,7 +105,7 @@ remain free? That is the LP
 
 $$\min \; f_0 + \sum_k f_k \varepsilon_k \quad \text{s.t.} \quad \varepsilon_k \in [-1, 1].$$
 
-A trivial LP --- solution $\varepsilon_k = -\operatorname{sign}(f_k)$ ---
+A trivial LP --- solution $\varepsilon_k = -\mathrm{sign}(f_k)$ ---
 but the *structure* lets you add the input-coordinate coupling as linear
 constraints on the input noise symbols, giving a real LP when you combine
 the affine underestimator with box-constraint propagation.

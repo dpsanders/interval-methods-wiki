@@ -17,7 +17,7 @@ lower-dimensional sub-box) and processing continues. In practice this
 one test eliminates ~90% of boxes on well-behaved problems and is
 responsible for most of Hansen-style algorithms' sub-linear empirical
 cost [4]. A slope-based variant (replacing the gradient with a slope
-matrix through $\operatorname{mid} \mathbf{X}$) tightens the test in
+matrix through $\mathrm{mid} \mathbf{X}$) tightens the test in
 regions where the gradient has large dependency [5, 6]. The catch is
 that it does nothing where the gradient contains zero — precisely
 where minimisers live — so the test must be combined with interval
@@ -108,7 +108,7 @@ $G_i(\mathbf{X})$ is, the more often the test fires. Good practice:
   $F(\mathbf{X})$ [3, 7].
 - For expressions where the gradient's natural extension still shows
   pessimism (common when $f$ has many repeated variables), compute
-  the gradient via the mean-value form around $\operatorname{mid}
+  the gradient via the mean-value form around $\mathrm{mid}
   \mathbf{X}$; this requires the Hessian and is expensive but much
   tighter [7].
 - Use slope bounds [5, 6] — see `../inclusion-forms/slopes.md`.
@@ -156,7 +156,7 @@ The user's `moore_skelboe_krawczyk` (see
 does not yet include a monotonicity test; it relies purely on Krawczyk
 on $\nabla f = 0$. Adding the test between the pop and the Krawczyk
 call would further reduce the box count on problems like Rosenbrock
-where $\nabla f$ restricted to $x_2 = \operatorname{mid} X_2$ is often
+where $\nabla f$ restricted to $x_2 = \mathrm{mid} X_2$ is often
 sign-definite well away from $(1,1)$.
 
 ### Sharp edges

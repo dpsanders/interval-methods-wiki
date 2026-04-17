@@ -19,7 +19,7 @@ The whole game is *choosing $\alpha$*. The scalar form $\alpha_i \equiv
 \{\nabla^2 f(\mathbf{x}) : \mathbf{x} \in \mathbf{X}\}$ has a lower
 spectral bound $\lambda_{\min}(H) \ge -2\alpha$. In the vector form, each
 $\alpha_i$ is chosen so that the symmetric matrix
-$\nabla^2 f(\mathbf{x}) + 2\operatorname{diag}(\alpha)$ is positive
+$\nabla^2 f(\mathbf{x}) + 2\mathrm{diag}(\alpha)$ is positive
 semidefinite for every $\mathbf{x} \in \mathbf{X}$ --- then $f^{U}$ is
 convex [2, §2].
 
@@ -51,7 +51,7 @@ $$\varphi(\mathbf{x}; \alpha) = \sum_i \alpha_i (x_i - \underline{x}_i)(\overlin
 Each term is a nonnegative concave quadratic vanishing at $x_i =
 \underline{x}_i$ and $x_i = \overline{x}_i$, with maximum
 $\alpha_i (\overline{x}_i - \underline{x}_i)^2 / 4$ at the midpoint. The
-Hessian of $-\varphi$ is $2\operatorname{diag}(\alpha)$. Define the
+Hessian of $-\varphi$ is $2\mathrm{diag}(\alpha)$. Define the
 underestimator
 
 $$f^{U}(\mathbf{x}) = f(\mathbf{x}) - \varphi(\mathbf{x}; \alpha).$$
@@ -67,8 +67,8 @@ Then:
   lower-bound gap has quadratic-in-width excess, hence second-order
   convergence of the lower bound as the box shrinks [2, Prop. 2].
 - $\nabla^2 f^{U}(\mathbf{x}) = \nabla^2 f(\mathbf{x}) +
-  2\operatorname{diag}(\alpha)$. Hence $f^{U}$ is convex on $\mathbf{X}$
-  iff $\nabla^2 f(\mathbf{x}) + 2\operatorname{diag}(\alpha) \succeq 0$
+  2\mathrm{diag}(\alpha)$. Hence $f^{U}$ is convex on $\mathbf{X}$
+  iff $\nabla^2 f(\mathbf{x}) + 2\mathrm{diag}(\alpha) \succeq 0$
   for every $\mathbf{x} \in \mathbf{X}$.
 
 The last condition is what the whole paper is about.
@@ -130,7 +130,7 @@ the tightest of the four except for special structure.
 **Vector $\alpha$ from PSD constraints.** To compute a *vector* $\alpha$
 directly, form the SDP
 
-$$\min \sum_i \alpha_i \cdot (\overline{x}_i - \underline{x}_i)^2 \quad \text{s.t.} \quad H^c + 2\operatorname{diag}(\alpha) - R \succeq 0, \quad \alpha \ge 0.$$
+$$\min \sum_i \alpha_i \cdot (\overline{x}_i - \underline{x}_i)^2 \quad \text{s.t.} \quad H^c + 2\mathrm{diag}(\alpha) - R \succeq 0, \quad \alpha \ge 0.$$
 
 This gives the tightest vector $\alpha$; in practice alphaBB codes solve a
 Gershgorin-style LP relaxation instead [2, §4.4].
