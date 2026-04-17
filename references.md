@@ -10,39 +10,39 @@ During research we downloaded 31 open-access preprints. The links below point di
 to the author/publisher-hosted PDF used as the source. These supplement the DOI
 citations in each section bibliography.
 
-| # | Paper | PDF |
-|---|---|---|
-| 1 | Rump 2010, *Verification methods: rigorous results using floating-point arithmetic*, Acta Numerica 19 | [link](https://www.tuhh.de/ti3/paper/rump/Ru10.pdf) |
-| 2 | Neumaier 2004, *Complete search in continuous global optimization and constraint satisfaction*, Acta Numerica 13 | [link](http://arnold-neumaier.at/ms/glopt03.pdf) |
-| 3 | Neumaier, *Improving interval enclosures* | [link](http://arnold-neumaier.at/ms/encl.pdf) |
-| 4 | Neumaier 1988, *Enclosure of solutions of parameter-dependent systems of equations* | [link](http://arnold-neumaier.at/ms/enclosure88.pdf) |
-| 5 | Neumaier & Shcherbina, *Safe bounds in linear and mixed-integer linear programming* | [link](http://arnold-neumaier.at/ms/mip.pdf) |
-| 6 | Schichl & Neumaier 2005, *Interval analysis on directed acyclic graphs for global optimization* | [link](http://arnold-neumaier.at/ms/dag.pdf) |
-| 7 | Schichl & Neumaier 2005, *Exclusion regions for systems of equations* | [link](http://arnold-neumaier.at/ms/excl.pdf) |
-| 8 | Schichl, Markót & Neumaier, *Exclusion regions for optimization problems* | [link](http://arnold-neumaier.at/ms/exclopt.pdf) |
-| 9 | Schichl, Neumaier, Markót & Domes, CPAIOR 2013, *On solving mixed-integer constraint satisfaction problems* | [link](http://arnold-neumaier.at/ms/cpaior2013.pdf) |
-| 10 | Domes & Neumaier, *Linear and parabolic relaxations for quadratic constraints* | [link](http://arnold-neumaier.at/ms/QuadRel.pdf) |
-| 11 | Domes & Neumaier, *Rigorous filtering using linear relaxations* | [link](http://arnold-neumaier.at/ms/linearcsp.pdf) |
-| 12 | Domes et al., *Rigorous global filtering methods with interval unions* | [link](http://arnold-neumaier.at/ms/UnionsCP.pdf) |
-| 13 | Domes & Neumaier, *Rigorous verification of feasibility* | [link](http://arnold-neumaier.at/ms/feas.pdf) |
-| 14 | Domes & Neumaier, *Constraint aggregation for rigorous global optimization* | [link](http://arnold-neumaier.at/ms/Aggregate.pdf) |
-| 15 | Domes & Neumaier, *Rigorous enclosures of ellipsoids and directed Cholesky factorizations* | [link](http://arnold-neumaier.at/ms/split.pdf) |
-| 16 | Domes & Neumaier 2010 | [link](http://arnold-neumaier.at/ms/rig.pdf) |
-| 17 | Kearfott 1996, *Interval Computations: Introduction, Uses, and Resources* (survey) | [link](https://interval.louisiana.edu/preprints/survey.pdf) |
-| 18 | Kearfott, *GlobSol user guide* | [link](https://interval.louisiana.edu/preprints/GlobSol-user-guide-preprint.pdf) |
-| 19 | Kearfott, *Interval methods in mathematical programming* | [link](https://interval.louisiana.edu/preprints/interval-methods-in-mathematical-programming.pdf) |
-| 20 | Kearfott 1988/1989, preconditioner technical report | [link](https://interval.louisiana.edu/preprints/1988-or-1989-preconditioner-technical-report.pdf) |
-| 21 | Kearfott 2005, new S-preconditioner | [link](https://interval.louisiana.edu/preprints/2005_new_S_preconditioner.as_submitted.pdf) |
-| 22 | Kearfott & Shi, scan preconditioner | [link](https://interval.louisiana.edu/preprints/shi-scan-preconditioner.pdf) |
-| 23 | Kearfott 1991, bound-constrained global optimization | [link](https://interval.louisiana.edu/preprints/1991-bound-constrained.pdf) |
-| 24 | Kearfott, large-scale constrained global optimization | [link](https://interval.louisiana.edu/preprints/big_constrai.pdf) |
-| 25 | Kearfott, constrained global optimization | [link](https://interval.louisiana.edu/preprints/constrai.pdf) |
-| 26 | Kearfott 2003, *Symbolic analysis for global optimization* | [link](https://interval.louisiana.edu/preprints/2003_symbolic_analysis_of_GO.pdf) |
-| 27 | Kearfott 2010, alternative global-optimization paradigm | [link](https://interval.louisiana.edu/preprints/2010-alternative-GO-paradigm.pdf) |
-| 28 | Kearfott 2012, perturbation-to-feasibility | [link](https://interval.louisiana.edu/preprints/2012-perturb-to-feasibility.pdf) |
-| 29 | Kearfott, validated global-optimization search comparisons | [link](https://interval.louisiana.edu/preprints/validated_global_optimization_search_comparisons.pdf) |
-| 30 | Kearfott & Du 1994, *The cluster problem in multivariate global optimization* | [link](https://interval.louisiana.edu/preprints/multcluster.pdf) |
-| 31 | Kearfott, single-minimum cluster analysis | [link](https://interval.louisiana.edu/preprints/uniclust.pdf) |
+| # | Paper |
+|---|---|
+| 1 | [Rump 2010, *Verification methods: rigorous results using floating-point arithmetic*, Acta Numerica 19](https://www.tuhh.de/ti3/paper/rump/Ru10.pdf) |
+| 2 | [Neumaier 2004, *Complete search in continuous global optimization and constraint satisfaction*, Acta Numerica 13](http://arnold-neumaier.at/ms/glopt03.pdf) |
+| 3 | [Neumaier, *Improving interval enclosures*](http://arnold-neumaier.at/ms/encl.pdf) |
+| 4 | [Neumaier 1988, *Enclosure of solutions of parameter-dependent systems of equations*](http://arnold-neumaier.at/ms/enclosure88.pdf) |
+| 5 | [Neumaier & Shcherbina, *Safe bounds in linear and mixed-integer linear programming*](http://arnold-neumaier.at/ms/mip.pdf) |
+| 6 | [Schichl & Neumaier 2005, *Interval analysis on directed acyclic graphs for global optimization*](http://arnold-neumaier.at/ms/dag.pdf) |
+| 7 | [Schichl & Neumaier 2005, *Exclusion regions for systems of equations*](http://arnold-neumaier.at/ms/excl.pdf) |
+| 8 | [Schichl, Markót & Neumaier, *Exclusion regions for optimization problems*](http://arnold-neumaier.at/ms/exclopt.pdf) |
+| 9 | [Schichl, Neumaier, Markót & Domes, CPAIOR 2013, *On solving mixed-integer constraint satisfaction problems*](http://arnold-neumaier.at/ms/cpaior2013.pdf) |
+| 10 | [Domes & Neumaier, *Linear and parabolic relaxations for quadratic constraints*](http://arnold-neumaier.at/ms/QuadRel.pdf) |
+| 11 | [Domes & Neumaier, *Rigorous filtering using linear relaxations*](http://arnold-neumaier.at/ms/linearcsp.pdf) |
+| 12 | [Domes et al., *Rigorous global filtering methods with interval unions*](http://arnold-neumaier.at/ms/UnionsCP.pdf) |
+| 13 | [Domes & Neumaier, *Rigorous verification of feasibility*](http://arnold-neumaier.at/ms/feas.pdf) |
+| 14 | [Domes & Neumaier, *Constraint aggregation for rigorous global optimization*](http://arnold-neumaier.at/ms/Aggregate.pdf) |
+| 15 | [Domes & Neumaier, *Rigorous enclosures of ellipsoids and directed Cholesky factorizations*](http://arnold-neumaier.at/ms/split.pdf) |
+| 16 | [Domes & Neumaier 2010](http://arnold-neumaier.at/ms/rig.pdf) |
+| 17 | [Kearfott 1996, *Interval Computations: Introduction, Uses, and Resources* (survey)](https://interval.louisiana.edu/preprints/survey.pdf) |
+| 18 | [Kearfott, *GlobSol user guide*](https://interval.louisiana.edu/preprints/GlobSol-user-guide-preprint.pdf) |
+| 19 | [Kearfott, *Interval methods in mathematical programming*](https://interval.louisiana.edu/preprints/interval-methods-in-mathematical-programming.pdf) |
+| 20 | [Kearfott 1988/1989, preconditioner technical report](https://interval.louisiana.edu/preprints/1988-or-1989-preconditioner-technical-report.pdf) |
+| 21 | [Kearfott 2005, new S-preconditioner](https://interval.louisiana.edu/preprints/2005_new_S_preconditioner.as_submitted.pdf) |
+| 22 | [Kearfott & Shi, scan preconditioner](https://interval.louisiana.edu/preprints/shi-scan-preconditioner.pdf) |
+| 23 | [Kearfott 1991, bound-constrained global optimization](https://interval.louisiana.edu/preprints/1991-bound-constrained.pdf) |
+| 24 | [Kearfott, large-scale constrained global optimization](https://interval.louisiana.edu/preprints/big_constrai.pdf) |
+| 25 | [Kearfott, constrained global optimization](https://interval.louisiana.edu/preprints/constrai.pdf) |
+| 26 | [Kearfott 2003, *Symbolic analysis for global optimization*](https://interval.louisiana.edu/preprints/2003_symbolic_analysis_of_GO.pdf) |
+| 27 | [Kearfott 2010, alternative global-optimization paradigm](https://interval.louisiana.edu/preprints/2010-alternative-GO-paradigm.pdf) |
+| 28 | [Kearfott 2012, perturbation-to-feasibility](https://interval.louisiana.edu/preprints/2012-perturb-to-feasibility.pdf) |
+| 29 | [Kearfott, validated global-optimization search comparisons](https://interval.louisiana.edu/preprints/validated_global_optimization_search_comparisons.pdf) |
+| 30 | [Kearfott & Du 1994, *The cluster problem in multivariate global optimization*](https://interval.louisiana.edu/preprints/multcluster.pdf) |
+| 31 | [Kearfott, single-minimum cluster analysis](https://interval.louisiana.edu/preprints/uniclust.pdf) |
 
 
 ## From interval-newton family
