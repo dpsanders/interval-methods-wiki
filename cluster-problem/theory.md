@@ -215,27 +215,27 @@ cuts the cluster radius multiplicatively [3, §12].
    Theorem 1 and Corollary 2. [[preprint]](https://interval.louisiana.edu/preprints/multcluster.pdf)
 2. K. Du and R.B. Kearfott, "The cluster problem in multivariate global
    optimization", *J. Global Optim.* 5(3), 253-265 (1994).
-   doi:10.1007/BF01096455. Multivariate generalization with the explicit
+   [doi:10.1007/BF01096455](https://doi.org/10.1007/BF01096455). Multivariate generalization with the explicit
    bound $N = \{2\lfloor\sqrt{2K/\lambda_{1,0}}\sqrt{\epsilon^{\alpha-2}}\rfloor+1\}^n$
    (their eq.(7)).
 3. A. Neumaier, "Complete search in continuous global optimization and
    constraint satisfaction", *Acta Numerica* 13, 271-369 (2004).
-   doi:10.1017/S0962492904000194. Section 15 is the canonical reference for
+   [doi:10.1017/S0962492904000194](https://doi.org/10.1017/S0962492904000194). Section 15 is the canonical reference for
    the cluster problem in the wider setting; gives the $s$-parameter
    accounting.
 4. H. Schichl and A. Neumaier, "Exclusion regions for systems of equations",
    *SIAM J. Numer. Anal.* 42(1), 383-408 (2005).
-   doi:10.1137/S0036142902418023. Proves the $k = 1$ vs $k = 2$ dichotomy
+   [doi:10.1137/S0036142902418023](https://doi.org/10.1137/S0036142902418023). Proves the $k = 1$ vs $k = 2$ dichotomy
    for equation-solving clusters ($C^n/\det F'(\mathbf{x}^*)$ constant in
    $\epsilon$ but exponential in $n$ at $k=1$; $(C\epsilon)^n/\det
    F'(\mathbf{x}^*)$ at $k=2$). [[preprint]](http://arnold-neumaier.at/ms/excl.pdf)
 5. A. Wechsung, S.D. Schaber, P.I. Barton, "The cluster problem revisited",
    *J. Global Optim.* 58(3), 429-438 (2014).
-   doi:10.1007/s10898-013-0059-9. Separates first-kind from second-kind
+   [doi:10.1007/s10898-013-0059-9](https://doi.org/10.1007/s10898-013-0059-9). Separates first-kind from second-kind
    clusters; extends the analysis to convex-relaxation-based branch-and-
    bound using the Bompadre-Mitsos [6] order-2 result.
 6. A. Bompadre and A. Mitsos, "Convergence rate of McCormick relaxations",
-   *J. Global Optim.* 52(1), 1-28 (2012). doi:10.1007/s10898-011-9685-2.
+   *J. Global Optim.* 52(1), 1-28 (2012). [doi:10.1007/s10898-011-9685-2](https://doi.org/10.1007/s10898-011-9685-2).
    Proves the $O(w^2)$ pointwise convergence of McCormick envelopes that
    underpins [5].
 7. T. Csendes and D. Ratz, "Subdivision direction selection in interval

@@ -173,43 +173,43 @@ the gap.
 1. H.D. Sherali and W.P. Adams, "A hierarchy of relaxations between the
    continuous and convex hull representations for zero-one programming
    problems", *SIAM J. Discrete Math.* 3(3), 411-430 (1990).
-   doi:10.1137/0403036. Original RLT for 0-1 programs.
+   [doi:10.1137/0403036](https://doi.org/10.1137/0403036). Original RLT for 0-1 programs.
 2. H.D. Sherali and C.H. Tuncbilek, "A global optimization algorithm for
    polynomial programming problems using a Reformulation-Linearization
    Technique", *J. Global Optim.* 2(1), 101-112 (1992).
-   doi:10.1007/BF00121304. The continuous-polynomial version.
+   [doi:10.1007/BF00121304](https://doi.org/10.1007/BF00121304). The continuous-polynomial version.
 3. F.A. Al-Khayyal and J.E. Falk, "Jointly constrained biconvex
    programming", *Math. Oper. Res.* 8(2), 273-286 (1983).
-   doi:10.1287/moor.8.2.273. The four bilinear McCormick inequalities
+   [doi:10.1287/moor](https://doi.org/10.1287/moor).8.2.273. The four bilinear McCormick inequalities
    are the convex hull of $\{(x, y, xy)\}$ on a box.
 4. J.B. Lasserre, "Global optimization with polynomials and the problem
    of moments", *SIAM J. Optim.* 11(3), 796-817 (2001).
-   doi:10.1137/S1052623400366802. SOS / moment hierarchy --- an SDP
+   [doi:10.1137/S1052623400366802](https://doi.org/10.1137/S1052623400366802). SOS / moment hierarchy --- an SDP
    counterpart to RLT, strictly stronger at the same level but far more
    expensive.
 5. X. Bao, N.V. Sahinidis, M. Tawarmalani, "Multiterm polyhedral
    relaxations for nonconvex quadratically constrained quadratic
    programs", *Optim. Methods Softw.* 24(4-5), 485-504 (2009).
-   doi:10.1080/10556780902971236.
+   [doi:10.1080/10556780902971236](https://doi.org/10.1080/10556780902971236).
 6. K.M. Anstreicher, "Semidefinite programming versus the reformulation-
    linearization technique for nonconvex quadratically constrained
    quadratic programming", *J. Global Optim.* 43(2-3), 471-484 (2009).
-   doi:10.1007/s10898-008-9372-0.
+   [doi:10.1007/s10898-008-9372-0](https://doi.org/10.1007/s10898-008-9372-0).
 7. J.P. Ruiz and I.E. Grossmann, "Using redundancy to strengthen the
    relaxation for the global optimization of MINLP problems",
    *Comp. & Chem. Eng.* 49, 70-84 (2013).
-   doi:10.1016/j.compchemeng.2012.09.013.
+   [doi:10.1016/j](https://doi.org/10.1016/j).compchemeng.2012.09.013.
 8. M. Tawarmalani and N.V. Sahinidis, "Global optimization of mixed-
    integer nonlinear programs: a theoretical and computational study",
-   *Math. Prog.* 99(3), 563-591 (2004). doi:10.1007/s10107-003-0467-6.
+   *Math. Prog.* 99(3), 563-591 (2004). [doi:10.1007/s10107-003-0467-6](https://doi.org/10.1007/s10107-003-0467-6).
    The RLT infrastructure inside BARON.
 9. F. Domes and A. Neumaier, "Linear and parabolic relaxations for
    quadratic constraints", *J. Global Optim.* 50(3), 543-574 (2011).
-   doi:10.1007/s10898-010-9615-8. Rigorous outer approximations for
+   [doi:10.1007/s10898-010-9615-8](https://doi.org/10.1007/s10898-010-9615-8). Rigorous outer approximations for
    quadratic constraints used in COCONUT. [[preprint]](http://arnold-neumaier.at/ms/QuadRel.pdf)
 10. F. Domes and A. Neumaier, "Rigorous filtering using linear
     relaxations", *J. Global Optim.* 53(3), 441-473 (2012).
-    doi:10.1007/s10898-011-9722-1. Outward-rounded LP-based box reduction. [[preprint]](http://arnold-neumaier.at/ms/linearcsp.pdf)
+    [doi:10.1007/s10898-011-9722-1](https://doi.org/10.1007/s10898-011-9722-1). Outward-rounded LP-based box reduction. [[preprint]](http://arnold-neumaier.at/ms/linearcsp.pdf)
 11. H.D. Sherali and W.P. Adams, *A Reformulation-Linearization Technique
     for Solving Discrete and Continuous Nonconvex Problems*, Kluwer
     (1999). Book-length reference.

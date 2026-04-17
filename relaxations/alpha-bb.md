@@ -205,38 +205,38 @@ $O(w^2)$ convergence order.
 
 1. C.D. Maranas and C.A. Floudas, "Global minimum potential energy
    conformations of small molecules", *J. Global Optim.* 4(2), 135-170
-   (1994). doi:10.1007/BF01096720. Introduces the $\alpha \sum (x_i -
+   (1994). [doi:10.1007/BF01096720](https://doi.org/10.1007/BF01096720). Introduces the $\alpha \sum (x_i -
    \underline{x}_i)(\overline{x}_i - x_i)$ underestimator for polynomial
    energy surfaces.
 2. C.S. Adjiman, S. Dallwig, C.A. Floudas, A. Neumaier, "A global
    optimization method, alphaBB, for general twice-differentiable
    constrained NLPs --- I. Theoretical advances", *Computers & Chem.
-   Eng.* 22(9), 1137-1158 (1998). doi:10.1016/S0098-1354(98)00027-1.
+   Eng.* 22(9), 1137-1158 (1998). [doi:10.1016/S0098-1354(98](https://doi.org/10.1016/S0098-1354(98))00027-1.
    Main alphaBB paper with scalar and vector $\alpha$, Gershgorin /
    scaled-Gershgorin / Hertz / E-matrix bounds.
 3. C.S. Adjiman, I.P. Androulakis, C.A. Floudas, "A global optimization
    method, alphaBB, for general twice-differentiable constrained NLPs ---
    II. Implementation and computational results", *Comp. & Chem. Eng.*
-   22(9), 1159-1179 (1998). doi:10.1016/S0098-1354(98)00218-X. Benchmarks
+   22(9), 1159-1179 (1998). [doi:10.1016/S0098-1354(98](https://doi.org/10.1016/S0098-1354(98))00218-X. Benchmarks
    and implementation details.
 4. J. Rohn, "Positive definiteness and stability of interval matrices",
    *SIAM J. Matrix Anal. Appl.* 15(1), 175-184 (1994).
-   doi:10.1137/S0895479891219216. NP-hardness of min-eigenvalue and
+   [doi:10.1137/S0895479891219216](https://doi.org/10.1137/S0895479891219216). NP-hardness of min-eigenvalue and
    vertex characterizations.
 5. D. Hertz, "The extreme eigenvalues and stability of real symmetric
    interval matrices", *IEEE Trans. Auto. Control* 37(4), 532-535 (1992).
-   doi:10.1109/9.126593. Vertex-based eigenvalue bound.
+   [doi:10.1109/9](https://doi.org/10.1109/9).126593. Vertex-based eigenvalue bound.
 6. A. Skjal, T. Westerlund, R. Misener, C.A. Floudas, "A generalization
    of the classical alphaBB convex underestimation via diagonal and
    nondiagonal quadratic terms", *J. Optim. Theory Appl.* 154(2),
-   462-490 (2012). doi:10.1007/s10957-012-0033-6.
+   462-490 (2012). [doi:10.1007/s10957-012-0033-6](https://doi.org/10.1007/s10957-012-0033-6).
 7. I.P. Androulakis, C.D. Maranas, C.A. Floudas, "alphaBB: a global
    optimization method for general constrained nonconvex problems",
-   *J. Global Optim.* 7(4), 337-363 (1995). doi:10.1007/BF01099647.
+   *J. Global Optim.* 7(4), 337-363 (1995). [doi:10.1007/BF01099647](https://doi.org/10.1007/BF01099647).
    Earlier exposition, box-constrained version.
 8. C.A. Meyer and C.A. Floudas, "Convex envelopes for edge-concave
    functions", *Math. Prog.* 103(2), 207-224 (2005).
-   doi:10.1007/s10107-005-0580-9. Sometimes combined with alphaBB on
+   [doi:10.1007/s10107-005-0580-9](https://doi.org/10.1007/s10107-005-0580-9). Sometimes combined with alphaBB on
    multilinear subproblems.
 9. C.A. Floudas, *Deterministic Global Optimization: Theory, Methods,
    and Applications*, Kluwer (2000). Book-length treatment.

@@ -69,7 +69,7 @@ that, higher order only tightens constants.
 For an unconstrained optimum, the first-order optimality condition is
 $\nabla f(\mathbf{x}^*) = \mathbf{0}$. Apply the Krawczyk operator [9, §1]
 
-$$K(\mathbf{X}, \mathbf{c}) = \mathbf{c} - Y \nabla f(\mathbf{c}) + (I - Y [\nabla^2 f](\mathbf{X}))(\mathbf{X} - \mathbf{c})$$
+$$K(\mathbf{X}, \mathbf{c}) = \mathbf{c} - Y \nabla f(\mathbf{c}) + (I - Y [\nabla^2 f] (\mathbf{X}))(\mathbf{X} - \mathbf{c})$$
 
 with $\mathbf{c} = \mathrm{mid}(\mathbf{X})$ and $Y$ an approximate
 inverse of $\nabla^2 f(\mathbf{c})$. If $K(\mathbf{X}, \mathbf{c}) \subset
@@ -77,7 +77,7 @@ inverse of $\nabla^2 f(\mathbf{c})$. If $K(\mathbf{X}, \mathbf{c}) \subset
 theorem guarantees exactly one solution of $\nabla f(\mathbf{x}) =
 \mathbf{0}$ in $\mathbf{X}$ and convergence of the Newton iteration from
 any starting point. Combined with a positive-definiteness check on
-$[\nabla^2 f](\mathbf{X})$, this certifies that $\mathbf{X}$ contains a
+$[\nabla^2 f] (\mathbf{X})$, this certifies that $\mathbf{X}$ contains a
 unique local minimum [4, §2; 5].
 
 This is the "one verified tight box displaces the whole cluster"
@@ -123,7 +123,7 @@ enlarges the exclusion region as far as the reduction operators allow.
 ### Multiple-precision-aided verification
 
 When the candidate minimum is near the representation limit of double
-precision, the Krawczyk test degenerates because $[\nabla^2 f](\mathbf{X})$
+precision, the Krawczyk test degenerates because $[\nabla^2 f] (\mathbf{X})$
 has entries with width comparable to the diagonal magnitude. The fix (Rump
 [11]) is to use 128-bit or arbitrary-precision arithmetic on the critical
 Hessian inversion and Krawczyk multiplication, while keeping the outer
@@ -141,7 +141,7 @@ boxes that inflate the volume. Kearfott's GlobSol [6] uses it
 aggressively; Araya-Trombettoni-Neveu [12] extend it into modern
 contractor codes.
 
-A *concavity test* checks $[\nabla^2 f](\mathbf{X})$ for failure of positive
+A *concavity test* checks $[\nabla^2 f] (\mathbf{X})$ for failure of positive
 semidefiniteness (e.g. negative diagonal or Gershgorin disks extending
 below zero); on an unconstrained problem a box where $\nabla^2 f$ is
 guaranteed negative-definite in some direction cannot contain a local
@@ -188,29 +188,29 @@ exploding uses all five.
 
 1. A. Wechsung, S.D. Schaber, P.I. Barton, "The cluster problem revisited",
    *J. Global Optim.* 58(3), 429-438 (2014).
-   doi:10.1007/s10898-013-0059-9.
+   [doi:10.1007/s10898-013-0059-9](https://doi.org/10.1007/s10898-013-0059-9).
 2. K. Du and R.B. Kearfott, "The cluster problem in multivariate global
    optimization", *J. Global Optim.* 5(3), 253-265 (1994).
-   doi:10.1007/BF01096455.
+   [doi:10.1007/BF01096455](https://doi.org/10.1007/BF01096455).
 3. A. Neumaier, "Complete search in continuous global optimization and
    constraint satisfaction", *Acta Numerica* 13, 271-369 (2004).
-   doi:10.1017/S0962492904000194. Sections 13-15 cover the cluster
+   [doi:10.1017/S0962492904000194](https://doi.org/10.1017/S0962492904000194). Sections 13-15 cover the cluster
    remedies.
 4. H. Schichl and A. Neumaier, "Exclusion regions for systems of
    equations", *SIAM J. Numer. Anal.* 42(1), 383-408 (2005).
-   doi:10.1137/S0036142902418023. The main paper for exclusion regions;
+   [doi:10.1137/S0036142902418023](https://doi.org/10.1137/S0036142902418023). The main paper for exclusion regions;
    refines Krawczyk and Kantorovich-style tests. [[preprint]](http://arnold-neumaier.at/ms/excl.pdf)
 5. S.M. Rump, "Verification methods: Rigorous results using floating-point
    arithmetic", *Acta Numerica* 19, 287-449 (2010).
-   doi:10.1017/S096249291000005X. Full reference for Krawczyk /
+   [doi:10.1017/S096249291000005X](https://doi.org/10.1017/S096249291000005X). Full reference for Krawczyk /
    Hansen-Sengupta and epsilon-inflation.
 6. R.B. Kearfott, *Rigorous Global Search: Continuous Problems*, Kluwer
    (1996). The GlobSol book; cluster-aware B&B with KKT verification.
 7. A. Bompadre and A. Mitsos, "Convergence rate of McCormick relaxations",
-   *J. Global Optim.* 52(1), 1-28 (2012). doi:10.1007/s10898-011-9685-2.
+   *J. Global Optim.* 52(1), 1-28 (2012). [doi:10.1007/s10898-011-9685-2](https://doi.org/10.1007/s10898-011-9685-2).
 8. K. Makino and M. Berz, "Efficient control of the dependency problem
    based on Taylor model methods", *Reliable Computing* 5(1), 3-12 (1999).
-   doi:10.1023/A:1026485406803.
+   [doi:10.1023/A:1026485406803](https://doi.org/10.1023/A:1026485406803).
 9. A. Neumaier, *Interval Methods for Systems of Equations*, Cambridge
    (1990). Krawczyk operator theory.
 10. W. Kahan, "A more complete interval arithmetic", Lecture notes, Univ. of
@@ -222,19 +222,19 @@ exploding uses all five.
     interval constraint propagation", *Proc. AAAI* (2010) and *Constraints*
     18(1), 110-141 (2013). Monotonicity in modern contractor codes.
 13. E. Baumann, "Optimal centered forms", *BIT* 28(1), 80-87 (1988).
-    doi:10.1007/BF01934696.
+    [doi:10.1007/BF01934696](https://doi.org/10.1007/BF01934696).
 14. R.B. Kearfott and K. Du, "The cluster problem in global optimization:
     the univariate case", *Computing Suppl.* 9, 117-127 (1993). [[preprint]](https://interval.louisiana.edu/preprints/multcluster.pdf)
 15. H. Schichl, M.C. Markot, A. Neumaier, "Exclusion regions for
     optimization problems", *J. Global Optim.* 59(2-3), 569-595 (2014).
-    doi:10.1007/s10898-014-0145-7. Extends [4] from equation-solving to
+    [doi:10.1007/s10898-014-0145-7](https://doi.org/10.1007/s10898-014-0145-7). Extends [4] from equation-solving to
     bound-constrained and general optimization.
 16. E. Hansen and G.W. Walster, *Global Optimization Using Interval
     Analysis* (2nd ed.), Marcel Dekker (2004). Chapter 12 on the cluster
     problem.
 17. A. Schobel and D. Scholz, "The theoretical and empirical rate of
     convergence for geometric branch-and-bound methods", *J. Global Optim.*
-    48(3), 473-495 (2010). doi:10.1007/s10898-009-9502-3.
+    48(3), 473-495 (2010). [doi:10.1007/s10898-009-9502-3](https://doi.org/10.1007/s10898-009-9502-3).
 
 Local PDFs:
 - `https://interval.louisiana.edu/preprints/multcluster.pdf` [2]

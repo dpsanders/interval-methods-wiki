@@ -197,40 +197,40 @@ Book-keeping points:
 1. G.P. McCormick, "Computability of global solutions to factorable
    nonconvex programs: Part I --- Convex underestimating problems",
    *Mathematical Programming* 10(1), 147-175 (1976).
-   doi:10.1007/BF01580665. Original composition rules and bilinear
+   [doi:10.1007/BF01580665](https://doi.org/10.1007/BF01580665). Original composition rules and bilinear
    envelopes.
 2. J.K. Scott, M.D. Stuber, P.I. Barton, "Generalized McCormick
    relaxations", *J. Global Optim.* 51(4), 569-606 (2011).
-   doi:10.1007/s10898-011-9664-7. Removes the inner-range assumption and
+   [doi:10.1007/s10898-011-9664-7](https://doi.org/10.1007/s10898-011-9664-7). Removes the inner-range assumption and
    gives sharper composition rules.
 3. F.A. Al-Khayyal and J.E. Falk, "Jointly constrained biconvex
    programming", *Math. Oper. Res.* 8(2), 273-286 (1983).
-   doi:10.1287/moor.8.2.273. Proves the McCormick bilinear inequalities
+   [doi:10.1287/moor](https://doi.org/10.1287/moor).8.2.273. Proves the McCormick bilinear inequalities
    define the convex hull of $\{(x, y, xy) : x \in [\underline{x},
    \overline{x}], y \in [\underline{y}, \overline{y}]\}$.
 4. A. Mitsos, B. Chachuat, P.I. Barton, "McCormick-based relaxations of
    algorithms", *SIAM J. Optim.* 20(2), 573-601 (2009).
-   doi:10.1137/080717341. Subgradient propagation rules.
+   [doi:10.1137/080717341](https://doi.org/10.1137/080717341). Subgradient propagation rules.
 5. C.A. Meyer and C.A. Floudas, "Trilinear monomials with mixed sign
    domains: Facets of the convex and concave envelopes", *J. Global
-   Optim.* 29(2), 125-155 (2004). doi:10.1023/B:JOGO.0000042112.92290.ac.
+   Optim.* 29(2), 125-155 (2004). [doi:10.1023/B:JOGO](https://doi.org/10.1023/B:JOGO).0000042112.92290.ac.
 6. A. Tsoukalas and A. Mitsos, "Multivariate McCormick relaxations",
    *J. Global Optim.* 59(2-3), 633-662 (2014).
-   doi:10.1007/s10898-014-0176-0.
+   [doi:10.1007/s10898-014-0176-0](https://doi.org/10.1007/s10898-014-0176-0).
 7. A. Bompadre and A. Mitsos, "Convergence rate of McCormick relaxations",
-   *J. Global Optim.* 52(1), 1-28 (2012). doi:10.1007/s10898-011-9685-2.
+   *J. Global Optim.* 52(1), 1-28 (2012). [doi:10.1007/s10898-011-9685-2](https://doi.org/10.1007/s10898-011-9685-2).
    Proves the $O(w^2)$ pointwise convergence.
 8. A. Wechsung, S.D. Schaber, P.I. Barton, "The cluster problem revisited",
    *J. Global Optim.* 58(3), 429-438 (2014).
-   doi:10.1007/s10898-013-0059-9. Uses [7] to establish the cluster-free
+   [doi:10.1007/s10898-013-0059-9](https://doi.org/10.1007/s10898-013-0059-9). Uses [7] to establish the cluster-free
    property of McCormick-based spatial B&B.
 9. K.A. Khan, H.A.J. Watson, P.I. Barton, "Differentiable McCormick
    relaxations", *J. Global Optim.* 67(4), 687-729 (2017).
-   doi:10.1007/s10898-016-0440-6. Smoothed envelopes with continuous
+   [doi:10.1007/s10898-016-0440-6](https://doi.org/10.1007/s10898-016-0440-6). Smoothed envelopes with continuous
    subgradients.
 10. J. Najman and A. Mitsos, "Tighter McCormick relaxations through
     subgradient propagation", *J. Global Optim.* 75(3), 565-593 (2019).
-    doi:10.1007/s10898-019-00791-0.
+    [doi:10.1007/s10898-019-00791-0](https://doi.org/10.1007/s10898-019-00791-0).
 
 ### Implementations
 

@@ -141,7 +141,7 @@ linearly in the number of nonlinear operations.
 ### Relation to Taylor models and McCormick
 
 - **Taylor models (order 1).** The mean-value form
-  $f(\mathbf{x}) \in f(\mathbf{x}_0) + [\nabla f](\mathbf{X})(\mathbf{x} -
+  $f(\mathbf{x}) \in f(\mathbf{x}_0) + [\nabla f] (\mathbf{X})(\mathbf{x} -
   \mathbf{x}_0)$ is essentially an affine form with no nonlinear error,
   with interval-valued gradient coefficients. Bounds are comparable.
 - **Taylor models (order $\ge 2$).** Strictly tighter than affine
@@ -198,37 +198,37 @@ This is the skeleton of Ninin-Messine-Hansen [4].
    and Applications", Brazilian Math Colloquium monograph (1997). See
    also their 2004 summary: L.H. de Figueiredo and J. Stolfi, "Affine
    arithmetic: concepts and applications", *Numer. Algorithms* 37(1-4),
-   147-158 (2004). doi:10.1023/B:NUMA.0000049462.70970.b6.
+   147-158 (2004). [doi:10.1023/B:NUMA](https://doi.org/10.1023/B:NUMA).0000049462.70970.b6.
 2. X.-H. Vu, D. Sam-Haroud, H. Schichl, "Interval propagation and search
    on directed acyclic graphs for numerical constraint solving",
    *J. Global Optim.* 45(4), 499-531 (2009).
-   doi:10.1007/s10898-008-9386-7. DAG-LP-linearization framework.
+   [doi:10.1007/s10898-008-9386-7](https://doi.org/10.1007/s10898-008-9386-7). DAG-LP-linearization framework.
 3. F. Messine, "Extensions of affine arithmetic: application to
    unconstrained global optimization", *J. Universal Computer Science*
-   8(11), 992-1015 (2002). doi:10.3217/jucs-008-11-0992.
+   8(11), 992-1015 (2002). [doi:10.3217/jucs-008-11-0992](https://doi.org/10.3217/jucs-008-11-0992).
 4. J. Ninin, F. Messine, P. Hansen, "A reliable affine relaxation method
    for global optimization", *4OR* 13(3), 247-277 (2015).
-   doi:10.1007/s10288-014-0269-0. Full spatial B&B with affine LP
+   [doi:10.1007/s10288-014-0269-0](https://doi.org/10.1007/s10288-014-0269-0). Full spatial B&B with affine LP
    relaxations.
 5. F. Messine, "Deterministic global optimization using interval
    constraint propagation techniques", *RAIRO Oper. Res.* 38(4), 277-293
-   (2004). doi:10.1051/ro:2004026. Higher-order extensions.
+   (2004). [doi:10.1051/ro:2004026](https://doi.org/10.1051/ro:2004026). Higher-order extensions.
 6. L. Kolev, "An improved interval linearization for solving nonlinear
    problems", *Numer. Algorithms* 37(1-4), 213-224 (2004).
-   doi:10.1023/B:NUMA.0000049470.76558.be. The "revised affine form"
+   [doi:10.1023/B:NUMA](https://doi.org/10.1023/B:NUMA).0000049470.76558.be. The "revised affine form"
    product formula.
 7. S.M. Rump and M. Kashiwagi, "Implementation and improvements of affine
    arithmetic", *Nonlinear Theory and Its Applications* 6(3), 341-359
-   (2015). doi:10.1587/nolta.6.341. Quality of rounding and nonlinear
+   (2015). [doi:10.1587/nolta](https://doi.org/10.1587/nolta).6.341. Quality of rounding and nonlinear
    approximation.
 8. H. Schichl and A. Neumaier, "Interval analysis on directed acyclic
    graphs for global optimization", *J. Global Optim.* 33(4), 541-562
-   (2005). doi:10.1007/s10898-005-0937-x. Companion DAG-propagation
+   (2005). [doi:10.1007/s10898-005-0937-x](https://doi.org/10.1007/s10898-005-0937-x). Companion DAG-propagation
    framework; handles reduced-cost tightening from LP relaxations. [[preprint]](http://arnold-neumaier.at/ms/dag.pdf)
 9. A. Baharev, F. Domes, A. Neumaier, "A robust approach for finding all
    well-separated solutions of sparse systems of nonlinear equations",
    *Numer. Algorithms* 76(1), 163-189 (2017).
-   doi:10.1007/s11075-016-0249-x. Affine-based LPs inside a systematic
+   [doi:10.1007/s11075-016-0249-x](https://doi.org/10.1007/s11075-016-0249-x). Affine-based LPs inside a systematic
    search for CSPs.
 
 ### Implementations

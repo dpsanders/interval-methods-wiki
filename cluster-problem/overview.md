@@ -147,23 +147,23 @@ the higher-order forms and verification strategies used in practice.
    for interior minima at a subdivision vertex. [[preprint]](https://interval.louisiana.edu/preprints/multcluster.pdf)
 2. K. Du and R.B. Kearfott, "The cluster problem in multivariate global
    optimization", *J. Global Optim.* 5(3), 253-265 (1994).
-   doi:10.1007/BF01096455. Multivariate generalization with
+   [doi:10.1007/BF01096455](https://doi.org/10.1007/BF01096455). Multivariate generalization with
    $N = \{2\lfloor\sqrt{2K/\lambda_{1,0}}\sqrt{\epsilon^{\alpha-2}}\rfloor+1\}^n$.
 3. A. Neumaier, "Complete search in continuous global optimization and
    constraint satisfaction", *Acta Numerica* 13, 271-369 (2004).
-   doi:10.1017/S0962492904000194. Section 15 analyses the cluster with
+   [doi:10.1017/S0962492904000194](https://doi.org/10.1017/S0962492904000194). Section 15 analyses the cluster with
    parameter $s$: overestimation $O(w^{s+1})$ gives $(\text{const})^{n/2}$
    at $s=0$, dimension-exponential but $w$-independent at $s=1$, vanishes
    as $w^{n/2}$ at $s=2$.
 4. H. Schichl and A. Neumaier, "Exclusion regions for systems of equations",
    *SIAM J. Numer. Anal.* 42(1), 383-408 (2005).
-   doi:10.1137/S0036142902418023. Section 3 gives the $k=1$ vs $k=2$
+   [doi:10.1137/S0036142902418023](https://doi.org/10.1137/S0036142902418023). Section 3 gives the $k=1$ vs $k=2$
    cluster-size comparison ($C^n/\det F'(\mathbf{x}^*)$ vs
    $(C\epsilon)^n/\det F'(\mathbf{x}^*)$) and builds the exclusion-region
    remedy. [[preprint]](http://arnold-neumaier.at/ms/excl.pdf)
 5. A. Wechsung, S.D. Schaber, P.I. Barton, "The cluster problem revisited",
    *J. Global Optim.* 58(3), 429-438 (2014).
-   doi:10.1007/s10898-013-0059-9. Sharpens the analysis for convex
+   [doi:10.1007/s10898-013-0059-9](https://doi.org/10.1007/s10898-013-0059-9). Sharpens the analysis for convex
    relaxations (including McCormick) and separates first-kind from second-
    kind clusters.
 
