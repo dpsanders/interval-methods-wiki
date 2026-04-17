@@ -23,6 +23,11 @@ COCONUT) we worked from documentation and published descriptions. This
 matters most for IBEX, whose contractor design informs the structure of the
 [contractors/](contractors/) section but whose source was never opened.
 
+
+## Implementation plan
+
+A concrete phased plan — audits the existing JuliaIntervals packages, proposes the three core abstractions (inclusion forms, contractors, interval-Newton operators), and lays out seven milestones with exit tests, critical files, and benchmarks: [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md).
+
 ## Sections
 
 ### Foundations
